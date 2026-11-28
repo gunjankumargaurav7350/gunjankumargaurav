@@ -1,0 +1,54 @@
+<mxfile host="app.diagrams.net" modified="2026-11-29T00:05:00.000Z" agent="Draw.io" version="24.7.17" type="device">
+  <diagram id="agentic-ai-cicd-flow" name="Agentic AI-Assisted CI/CD Flow">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="560" background="#0B1120" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title Header -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:20px;color:#FFFFFF;&quot;&gt;Agentic AI-Assisted CI/CD Pipeline (POC)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#94A3B8;&quot;&gt;Terraform Change Review, Failure Triage &amp;amp; Human-in-the-Loop Governance&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="520" height="50" as="geometry" />
+        </mxCell>
+        <!-- Stage 1: Trigger -->
+        <mxCell id="stage1" value="&lt;b style=&quot;font-size:14px;color:#38BDF8;&quot;&gt;1. TRIGGER EVENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#F8FAFC;&quot;&gt;Terraform PR /&lt;br&gt;Failed CI/CD Run&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;• HCL Diff &amp;amp; Plan Artifact&lt;br&gt;• Azure DevOps / GitHub Actions Logs&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#0078D4;strokeWidth=2;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="230" height="170" as="geometry" />
+        </mxCell>
+        <!-- Stage 2: LLM Agent -->
+        <mxCell id="stage2" value="&lt;b style=&quot;font-size:14px;color:#C084FC;&quot;&gt;2. AI REVIEW &amp;amp; TRIAGE&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#F8FAFC;&quot;&gt;LLM-Based AI Review &amp;amp; Triage Agent&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#E2E8F0;&quot;&gt;• Summarizes Terraform plan / HCL diffs&lt;br&gt;• Analyzes pipeline logs &amp;amp; scanner findings&lt;br&gt;• Proposes safe remediation steps&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#38BDF8;&quot;&gt;[Advisory Only — No Direct Apply]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111827;strokeColor=#8A2BE2;strokeWidth=2;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="120" width="290" height="210" as="geometry" />
+        </mxCell>
+        <!-- Stage 3: Mandatory Human Approval Gate -->
+        <mxCell id="stage3" value="&lt;b style=&quot;font-size:13px;color:#FBBF24;&quot;&gt;3. GOVERNANCE GATE&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#FFFFFF;&quot;&gt;Mandatory Human&lt;br&gt;Approval Gate&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FDE68A;&quot;&gt;Engineer reviews AI summary&lt;br&gt;&amp;amp; remediation plan&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E1B18;strokeColor=#F59E0B;strokeWidth=2;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="140" width="210" height="170" as="geometry" />
+        </mxCell>
+        <!-- Decision Diamond: Approved? -->
+        <mxCell id="decision" value="&lt;b style=&quot;font-size:13px;color:#FEF3C7;&quot;&gt;Approved?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#F59E0B;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="935" y="165" width="110" height="120" as="geometry" />
+        </mxCell>
+        <!-- Stage 4: Controlled Execution -->
+        <mxCell id="stage4" value="&lt;b style=&quot;font-size:13px;color:#34D399;&quot;&gt;4. EXECUTION&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#FFFFFF;&quot;&gt;Controlled Execution&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#A7F3D0;&quot;&gt;• Terraform Apply / PR Fix&lt;br&gt;• RBAC &amp;amp; Managed Identity&lt;br&gt;• Full Audit Trail&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#06281E;strokeColor=#10B981;strokeWidth=2;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="140" width="190" height="170" as="geometry" />
+        </mxCell>
+        <!-- Rejection Node -->
+        <mxCell id="rejected" value="&lt;b style=&quot;font-size:13px;color:#FCA5A5;&quot;&gt;Blocked / Changes Requested&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FECACA;&quot;&gt;No production action taken — feedback posted to PR&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2A1215;strokeColor=#EF4444;strokeWidth=1.5;dashed=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="390" width="365" height="65" as="geometry" />
+        </mxCell>
+        <!-- Connectors -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#38BDF8;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="stage1" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C084FC;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="stage2" target="stage3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="stage3" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#10B981;strokeWidth=2;fontColor=#34D399;fontStyle=1;endArrow=block;endFill=1;" edge="1" parent="1" source="decision" target="stage4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="NO" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#EF4444;strokeWidth=2;dashed=1;fontColor=#FCA5A5;fontStyle=1;endArrow=block;endFill=1;" edge="1" parent="1" source="decision" target="rejected">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

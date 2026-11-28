@@ -240,21 +240,16 @@ Built reusable Terraform modules and configured remote state with state locking 
 Built a proof of concept using LLM-based AI Agents to review Terraform changes and help troubleshoot CI/CD failures, with **human approval required before any production-impacting action**.
 
 <p align="center">
-  <img src="./assets/llm-rag-ai-agent.png" alt="Agentic AI CI/CD Troubleshooting Architecture" width="90%" />
+  <img src="./assets/agentic-ai-cicd-flow.svg" alt="Agentic AI-Assisted CI/CD Pipeline Flow (Draw.io / Visio)" width="100%" />
 </p>
 
-```text
-[ Terraform PR / Failed CI/CD Run ]
-                 |
-                 v
-[ LLM-Based AI Review & Triage Agent ]
-   • Summarizes Terraform plan / HCL diffs
-   • Analyzes pipeline logs & scanner findings
-   • Proposes remediation steps
-                 |
-                 v
-[ Mandatory Human Approval Gate ] ---> (Approved?) ---> [ Controlled Execution ]
-```
+<p align="center">
+  <sub>📐 Editable diagram source: <a href="./assets/agentic-ai-cicd-flow.drawio"><code>assets/agentic-ai-cicd-flow.drawio</code></a></sub>
+</p>
+
+<p align="center">
+  <img src="./assets/llm-rag-ai-agent.png" alt="Agentic AI CI/CD Troubleshooting Architecture" width="90%" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 

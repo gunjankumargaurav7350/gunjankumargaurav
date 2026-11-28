@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 510" width="1280" height="510" role="img" aria-labelledby="title desc">
+  <title id="title">Agentic AI-Assisted CI/CD Pipeline (POC)</title>
+  <desc id="desc">Flow diagram showing Terraform PR or Failed CI/CD Run triggering an LLM-Based AI Review and Triage Agent, followed by a Mandatory Human Approval Gate, Approved decision diamond, and Controlled Execution or Blocked path.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="55%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#11102C"/>
+    </linearGradient>
+
+    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="55%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#8A2BE2"/>
+    </linearGradient>
+
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10203A"/>
+      <stop offset="100%" stop-color="#0B1528"/>
+    </linearGradient>
+
+    <linearGradient id="cardPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1C1538"/>
+      <stop offset="100%" stop-color="#110E24"/>
+    </linearGradient>
+
+    <linearGradient id="cardAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261D0F"/>
+      <stop offset="100%" stop-color="#16120B"/>
+    </linearGradient>
+
+    <linearGradient id="cardGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B2922"/>
+      <stop offset="100%" stop-color="#071B17"/>
+    </linearGradient>
+
+    <pattern id="gridDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.7"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C084FC"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EF4444"/>
+    </marker>
+  </defs>
+
+  <style>
+    .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <!-- Canvas Background & Subtle Visio/Draw.io Grid -->
+  <rect x="0" y="0" width="1280" height="510" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1280" height="510" rx="16" fill="url(#gridDots)"/>
+  <rect x="1" y="1" width="1278" height="508" rx="15" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Top Accent Line -->
+  <rect x="32" y="24" width="1216" height="3" rx="2" fill="url(#headerBar)"/>
+
+  <!-- Header -->
+  <text x="36" y="58" class="font" font-size="21" font-weight="700" fill="#F8FAFC">Agentic AI-Assisted CI/CD Pipeline (POC)</text>
+  <text x="36" y="80" class="font" font-size="13" fill="#94A3B8">Visio / Draw.io Workflow — Terraform Change Review, Failure Triage &amp; Human-in-the-Loop Governance</text>
+
+  <!-- Top-Right Status Pill -->
+  <rect x="984" y="42" width="260" height="32" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="1004" cy="58" r="5" fill="#F59E0B"/>
+  <text x="1017" y="63" class="font" font-size="12" font-weight="600" fill="#FDE68A">Human Approval Required Before Apply</text>
+
+  <!-- ==================== STAGE 1: TRIGGER ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="36" y="130" width="225" height="215" rx="12" fill="url(#cardBlue)" stroke="#0078D4" stroke-width="2"/>
+    <rect x="36" y="130" width="225" height="36" rx="12" fill="#0078D4" fill-opacity="0.22"/>
+    <text x="52" y="153" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">01 · TRIGGER EVENT</text>
+
+    <text x="52" y="192" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Terraform PR /</text>
+    <text x="52" y="213" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Failed CI/CD Run</text>
+
+    <rect x="52" y="234" width="193" height="36" rx="7" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="65" cy="252" r="3.5" fill="#38BDF8"/>
+    <text x="76" y="256" class="font" font-size="12" fill="#E2E8F0">Terraform Plan &amp; HCL Diff</text>
+
+    <rect x="52" y="280" width="193" height="44" rx="7" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="65" cy="296" r="3.5" fill="#00D2FF"/>
+    <text x="76" y="300" class="font" font-size="12" fill="#E2E8F0">Azure DevOps / GitHub</text>
+    <text x="76" y="316" class="font" font-size="11.5" fill="#94A3B8">Actions Pipeline Logs</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="261" y1="237" x2="309" y2="237" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+
+  <!-- ==================== STAGE 2: LLM AGENT ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="316" y="114" width="315" height="247" rx="12" fill="url(#cardPurple)" stroke="#8A2BE2" stroke-width="2"/>
+    <rect x="316" y="114" width="315" height="36" rx="12" fill="#8A2BE2" fill-opacity="0.25"/>
+    <text x="334" y="137" class="mono" font-size="11.5" font-weight="700" fill="#D8B4FE">02 · AI REVIEW &amp; TRIAGE</text>
+
+    <text x="334" y="176" class="font" font-size="16" font-weight="700" fill="#FFFFFF">LLM-Based AI Review &amp;</text>
+    <text x="334" y="197" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Triage Agent</text>
+
+    <!-- 3 Bullet Cards -->
+    <rect x="334" y="213" width="279" height="34" rx="7" fill="#0D0A1D" stroke="#4C1D95" stroke-width="1"/>
+    <circle cx="348" cy="230" r="3.5" fill="#00D2FF"/>
+    <text x="360" y="234" class="font" font-size="12.5" fill="#E2E8F0">Summarizes Terraform plan &amp; HCL diffs</text>
+
+    <rect x="334" y="255" width="279" height="34" rx="7" fill="#0D0A1D" stroke="#4C1D95" stroke-width="1"/>
+    <circle cx="348" cy="272" r="3.5" fill="#C084FC"/>
+    <text x="360" y="276" class="font" font-size="12.5" fill="#E2E8F0">Analyzes pipeline logs &amp; scanner findings</text>
+
+    <rect x="334" y="297" width="279" height="34" rx="7" fill="#0D0A1D" stroke="#4C1D95" stroke-width="1"/>
+    <circle cx="348" cy="314" r="3.5" fill="#38BDF8"/>
+    <text x="360" y="318" class="font" font-size="12.5" fill="#E2E8F0">Proposes safe remediation steps</text>
+
+    <text x="334" y="350" class="mono" font-size="11" fill="#38BDF8">ADVISORY ONLY · NO AUTONOMOUS APPLY</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="631" y1="237" x2="679" y2="237" stroke="#C084FC" stroke-width="2.5" marker-end="url(#arrowPurple)"/>
+
+  <!-- ==================== STAGE 3: MANDATORY HUMAN APPROVAL GATE ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="686" y="130" width="205" height="215" rx="12" fill="url(#cardAmber)" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="686" y="130" width="205" height="36" rx="12" fill="#F59E0B" fill-opacity="0.22"/>
+    <text x="702" y="153" class="mono" font-size="11.5" font-weight="700" fill="#FBBF24">03 · GOVERNANCE GATE</text>
+
+    <text x="702" y="192" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Mandatory Human</text>
+    <text x="702" y="213" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Approval Gate</text>
+
+    <rect x="702" y="232" width="173" height="94" rx="8" fill="#120E08" stroke="#78350F" stroke-width="1"/>
+    <text x="714" y="253" class="font" font-size="12" font-weight="600" fill="#FDE68A">Engineer verifies:</text>
+    <text x="714" y="274" class="font" font-size="12" fill="#E2E8F0">• AI diff summary</text>
+    <text x="714" y="294" class="font" font-size="12" fill="#E2E8F0">• Security gate results</text>
+    <text x="714" y="314" class="font" font-size="12" fill="#E2E8F0">• Blast radius &amp; fix</text>
+  </g>
+
+  <!-- Connector 3 -> Decision Diamond -->
+  <line x1="891" y1="237" x2="928" y2="237" stroke="#F59E0B" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+
+  <!-- ==================== DECISION DIAMOND: APPROVED? ==================== -->
+  <g filter="url(#cardShadow)">
+    <polygon points="990,175 1046,237 990,299 934,237" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="990" y="242" text-anchor="middle" class="font" font-size="13.5" font-weight="700" fill="#FEF3C7">Approved?</text>
+  </g>
+
+  <!-- Connector Diamond -> Stage 4 (YES) -->
+  <line x1="1046" y1="237" x2="1088" y2="237" stroke="#10B981" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="1051" y="212" width="34" height="18" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="1068" y="225" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">YES</text>
+
+  <!-- ==================== STAGE 4: CONTROLLED EXECUTION ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="1095" y="130" width="150" height="215" rx="12" fill="url(#cardGreen)" stroke="#10B981" stroke-width="2"/>
+    <rect x="1095" y="130" width="150" height="36" rx="12" fill="#10B981" fill-opacity="0.22"/>
+    <text x="1108" y="153" class="mono" font-size="11" font-weight="700" fill="#34D399">04 · EXECUTION</text>
+
+    <text x="1108" y="192" class="font" font-size="15.5" font-weight="700" fill="#FFFFFF">Controlled</text>
+    <text x="1108" y="212" class="font" font-size="15.5" font-weight="700" fill="#FFFFFF">Execution</text>
+
+    <rect x="1108" y="232" width="124" height="94" rx="8" fill="#051612" stroke="#065F46" stroke-width="1"/>
+    <text x="1117" y="253" class="font" font-size="11.5" fill="#A7F3D0">✓ Terraform Apply</text>
+    <text x="1117" y="274" class="font" font-size="11.5" fill="#A7F3D0">✓ Remediation PR</text>
+    <text x="1117" y="295" class="font" font-size="11.5" fill="#A7F3D0">✓ Azure RBAC &amp;</text>
+    <text x="1127" y="311" class="font" font-size="11.5" fill="#A7F3D0">Audit Logged</text>
+  </g>
+
+  <!-- ==================== REJECTION BRANCH (NO) ==================== -->
+  <path d="M 990 299 L 990 425 L 908 425" fill="none" stroke="#EF4444" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrowRed)"/>
+  <rect x="971" y="346" width="38" height="20" rx="4" fill="#450A0A" stroke="#EF4444" stroke-width="1"/>
+  <text x="990" y="360" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FCA5A5">NO</text>
+
+  <!-- Blocked / Feedback Box -->
+  <g filter="url(#cardShadow)">
+    <rect x="460" y="392" width="440" height="66" rx="10" fill="#231015" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="5 3"/>
+    <circle cx="484" cy="414" r="6" fill="#EF4444"/>
+    <line x1="480" y1="414" x2="488" y2="414" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="498" y="419" class="font" font-size="14" font-weight="700" fill="#FCA5A5">Blocked — No Production Action Executed</text>
+    <text x="480" y="441" class="font" font-size="12" fill="#FECACA">Feedback &amp; AI findings remain in PR / pipeline logs for manual review</text>
+  </g>
+
+  <!-- Feedback Arrow back to Trigger -->
+  <path d="M 460 425 L 148 425 L 148 352" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowCyan)"/>
+  <text x="295" y="416" text-anchor="middle" class="font" font-size="11.5" fill="#94A3B8">Developer Updates PR / Re-runs Pipeline</text>
+</svg>
