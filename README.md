@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,45:0078D4,100:8A2BE2&height=280&section=header&text=GUNJAN%20KUMAR%20GAURAV&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Azure%20%7C%20Terraform%20%7C%20DevSecOps&descAlignY=58&descSize=19&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,45:0078D4,100:8A2BE2&height=280&section=header&text=GUNJAN%20KUMAR%20GAURAV&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26amp%3B%20DevOps%20Engineer%20%7C%20Azure%20%7C%20Terraform%20%7C%20DevSecOps&descAlignY=58&descSize=19&animation=fadeIn" width="100%"/>
 
 <br/>
 
