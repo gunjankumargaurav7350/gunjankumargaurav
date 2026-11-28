@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 698" width="1200" height="698" role="img" aria-labelledby="sk-title sk-desc">
+  <title id="sk-title">Technical Skills Matrix — Gunjan Kumar Gaurav</title>
+  <desc id="sk-desc">9-domain Cloud, DevOps, IaC, DevSecOps, Identity, Monitoring, Containers, Scripting, and Agentic AI technical skills matrix.</desc>
+  <defs>
+    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A17"/>
+      <stop offset="55%" stop-color="#0B1225"/>
+      <stop offset="100%" stop-color="#120E28"/>
+    </linearGradient>
+    <linearGradient id="skBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#8A2BE2"/>
+    </linearGradient>
+    <pattern id="skDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1E293B" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <style>
+    .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="698" rx="16" fill="url(#skBg)"/>
+  <rect x="0" y="0" width="1200" height="698" rx="16" fill="url(#skDots)"/>
+  <rect x="1" y="1" width="1198" height="696" rx="15" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="1152" height="3" rx="1.5" fill="url(#skBar)"/>
+  <text x="26" y="48" class="font" font-size="19" font-weight="700" fill="#FFFFFF">Technical Stack &amp; Tooling Radar</text>
+  <text x="1174" y="48" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">9 DOMAINS · 67 PRODUCTION &amp; POC TECHNOLOGIES</text>
+
+  
+    <g>
+      <rect x="24" y="72" width="566" height="148" rx="12" fill="#091529" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="46" cy="96" r="4.5" fill="#38BDF8"/>
+      <text x="59" y="100" class="mono" font-size="12" font-weight="700" fill="#38BDF8">CLOUD (AZURE)</text>
+      <text x="572" y="100" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Architecture, Governance &amp; Networking</text>
+      <line x1="42" y1="111" x2="572" y2="111" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="42" y="124" width="124" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="104" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Microsoft Azure</text>
+    <rect x="174" y="124" width="186" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="267" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Landing Zone (CAF)</text>
+    <rect x="368" y="124" width="158" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="447" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Hub-Spoke Networking</text>
+    <rect x="42" y="156" width="130" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="107" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Governance</text>
+    <rect x="180" y="156" width="103" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="231.5" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Policy</text>
+    <rect x="291" y="156" width="55" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="318.5" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">VNets</text>
+    <rect x="354" y="156" width="68" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="388" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Subnets</text>
+    <rect x="430" y="156" width="48" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="454" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">NSGs</text>
+    <rect x="42" y="188" width="103" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="93.5" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Route Tables</text>
+    <rect x="153" y="188" width="110" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="208" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Bastion</text>
+    <rect x="271" y="188" width="151" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="346.5" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Application Gateway</text>
+    </g>
+    <g>
+      <rect x="610" y="72" width="566" height="148" rx="12" fill="#110F28" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="632" cy="96" r="4.5" fill="#A78BFA"/>
+      <text x="645" y="100" class="mono" font-size="12" font-weight="700" fill="#A78BFA">CI/CD &amp; DEVOPS</text>
+      <text x="1158" y="100" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Pipelines, Runners &amp; Source Control</text>
+      <line x1="628" y1="111" x2="1158" y2="111" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="628" y="124" width="103" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="679.5" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure DevOps</text>
+    <rect x="739" y="124" width="117" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="797.5" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">YAML Pipelines</text>
+    <rect x="864" y="124" width="165" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="946.5" y="140" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Multi-Stage Pipelines</text>
+    <rect x="628" y="156" width="179" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="717.5" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Classic Build &amp; Release</text>
+    <rect x="815" y="156" width="117" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="873.5" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">GitHub Actions</text>
+    <rect x="940" y="156" width="151" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1015.5" y="172" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Service Connections</text>
+    <rect x="628" y="188" width="144" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="700" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Self-Hosted Agents</text>
+    <rect x="780" y="188" width="46" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="803" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Git</text>
+    <rect x="834" y="188" width="61" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="864.5" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">GitHub</text>
+    <rect x="903" y="188" width="96" height="24" rx="6" fill="#1C1742" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="951" y="204" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Repos</text>
+    </g>
+    <g>
+      <rect x="24" y="236" width="1152" height="128" rx="12" fill="#081822" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="46" cy="260" r="4.5" fill="#22D3EE"/>
+      <text x="59" y="264" class="mono" font-size="12" font-weight="700" fill="#22D3EE">DEVSECOPS &amp; SECURITY SCANNING</text>
+      <text x="1158" y="264" text-anchor="end" class="font" font-size="11" fill="#94A3B8">SAST, DAST, IaC Policy, Container, SBOM, Signing, Secret Detection &amp; Testing</text>
+      <line x1="42" y1="275" x2="1158" y2="275" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="42" y="288" width="82" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="83" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">SonarQube</text>
+    <rect x="132" y="288" width="68" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="166" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Semgrep</text>
+    <rect x="208" y="288" width="82" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="249" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">OWASP ZAP</text>
+    <rect x="298" y="288" width="48" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="322" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Snyk</text>
+    <rect x="354" y="288" width="172" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="440" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">OWASP Dependency-Check</text>
+    <rect x="534" y="288" width="89" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="578.5" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Dependabot</text>
+    <rect x="631" y="288" width="68" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="665" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Checkov</text>
+    <rect x="707" y="288" width="55" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="734.5" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">tfsec</text>
+    <rect x="770" y="288" width="61" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="800.5" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">TFLint</text>
+    <rect x="839" y="288" width="48" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="863" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">KICS</text>
+    <rect x="895" y="288" width="82" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="936" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Terrascan</text>
+    <rect x="985" y="288" width="46" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1008" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">OPA</text>
+    <rect x="1039" y="288" width="55" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1066.5" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Trivy</text>
+    <rect x="1102" y="288" width="55" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1129.5" y="304" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Grype</text>
+    <rect x="42" y="320" width="96" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="90" y="336" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Syft (SBOM)</text>
+    <rect x="146" y="320" width="61" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="176.5" y="336" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Cosign</text>
+    <rect x="215" y="320" width="89" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="259.5" y="336" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">TruffleHog</text>
+    <rect x="312" y="320" width="75" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="349.5" y="336" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Gitleaks</text>
+    <rect x="395" y="320" width="82" height="24" rx="6" fill="#0D2938" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="436" y="336" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Terratest</text>
+    </g>
+    <g>
+      <rect x="24" y="380" width="370" height="154" rx="12" fill="#0B1328" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="46" cy="404" r="4.5" fill="#60A5FA"/>
+      <text x="59" y="408" class="mono" font-size="12" font-weight="700" fill="#60A5FA">INFRASTRUCTURE AS CODE</text>
+      <text x="376" y="408" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Modular Provisioning &amp; State</text>
+      <line x1="42" y1="419" x2="376" y2="419" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="42" y="432" width="82" height="24" rx="6" fill="#132145" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="83" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Terraform</text>
+    <rect x="132" y="432" width="137" height="24" rx="6" fill="#132145" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="200.5" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Terraform Modules</text>
+    <rect x="42" y="464" width="213" height="24" rx="6" fill="#132145" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="148.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Remote State &amp; State Locking</text>
+    <rect x="263" y="464" width="55" height="24" rx="6" fill="#132145" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="290.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Bicep</text>
+    </g>
+    <g>
+      <rect x="415" y="380" width="370" height="154" rx="12" fill="#19140E" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="437" cy="404" r="4.5" fill="#FBBF24"/>
+      <text x="450" y="408" class="mono" font-size="12" font-weight="700" fill="#FBBF24">IDENTITY &amp; GOVERNANCE</text>
+      <text x="767" y="408" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Zero-Trust Access &amp; Posture</text>
+      <line x1="433" y1="419" x2="767" y2="419" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="433" y="432" width="89" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="477.5" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure RBAC</text>
+    <rect x="530" y="432" width="46" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="553" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">PIM</text>
+    <rect x="584" y="432" width="130" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="649" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Managed Identity</text>
+    <rect x="433" y="464" width="82" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="474" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Key Vault</text>
+    <rect x="523" y="464" width="213" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="629.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Microsoft Defender for Cloud</text>
+    <rect x="433" y="496" width="46" height="24" rx="6" fill="#2B2112" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="456" y="512" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">WAF</text>
+    </g>
+    <g>
+      <rect x="806" y="380" width="370" height="154" rx="12" fill="#071D18" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="828" cy="404" r="4.5" fill="#34D399"/>
+      <text x="841" y="408" class="mono" font-size="12" font-weight="700" fill="#34D399">MONITORING</text>
+      <text x="1158" y="408" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Telemetry, Alerts &amp; Cost Visibility</text>
+      <line x1="824" y1="419" x2="1158" y2="419" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="824" y="432" width="110" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="879" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Azure Monitor</text>
+    <rect x="942" y="432" width="110" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="997" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Log Analytics</text>
+    <rect x="1060" y="432" width="68" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1094" y="448" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Grafana</text>
+    <rect x="824" y="464" width="61" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="854.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Nagios</text>
+    <rect x="893" y="464" width="61" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="923.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Zabbix</text>
+    <rect x="962" y="464" width="75" height="24" rx="6" fill="#0D2E27" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="999.5" y="480" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">OpenCost</text>
+    </g>
+    <g>
+      <rect x="24" y="550" width="370" height="124" rx="12" fill="#091529" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="46" cy="574" r="4.5" fill="#38BDF8"/>
+      <text x="59" y="578" class="mono" font-size="12" font-weight="700" fill="#38BDF8">CONTAINERS</text>
+      <text x="376" y="578" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Orchestration &amp; Runtimes</text>
+      <line x1="42" y1="589" x2="376" y2="589" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="42" y="602" width="61" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="72.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Docker</text>
+    <rect x="111" y="602" width="89" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="155.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Kubernetes</text>
+    <rect x="208" y="602" width="46" height="24" rx="6" fill="#0F223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="231" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">AKS</text>
+    </g>
+    <g>
+      <rect x="415" y="550" width="370" height="124" rx="12" fill="#1D0F1D" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="437" cy="574" r="4.5" fill="#F472B6"/>
+      <text x="450" y="578" class="mono" font-size="12" font-weight="700" fill="#F472B6">SCRIPTING &amp; OS</text>
+      <text x="767" y="578" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Automation &amp; Server Admin</text>
+      <line x1="433" y1="589" x2="767" y2="589" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="433" y="602" width="89" height="24" rx="6" fill="#311631" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="477.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">PowerShell</text>
+    <rect x="530" y="602" width="48" height="24" rx="6" fill="#311631" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="554" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Bash</text>
+    <rect x="586" y="602" width="117" height="24" rx="6" fill="#311631" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="644.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Windows Server</text>
+    <rect x="711" y="602" width="55" height="24" rx="6" fill="#311631" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="738.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Linux</text>
+    </g>
+    <g>
+      <rect x="806" y="550" width="370" height="124" rx="12" fill="#150F28" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="828" cy="574" r="4.5" fill="#C084FC"/>
+      <text x="841" y="578" class="mono" font-size="12" font-weight="700" fill="#C084FC">AGENTIC AI (POC)</text>
+      <text x="1158" y="578" text-anchor="end" class="font" font-size="11" fill="#94A3B8">Human-Approved AI Workflows</text>
+      <line x1="824" y1="589" x2="1158" y2="589" stroke="#1E293B" stroke-width="1"/>
+      
+    <rect x="824" y="602" width="151" height="24" rx="6" fill="#241845" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="899.5" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">LLM-based AI Agents</text>
+    <rect x="983" y="602" width="130" height="24" rx="6" fill="#241845" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1048" y="618" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Terraform Review</text>
+    <rect x="824" y="634" width="165" height="24" rx="6" fill="#241845" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="906.5" y="650" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">CI/CD Troubleshooting</text>
+    <rect x="997" y="634" width="117" height="24" rx="6" fill="#241845" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1055.5" y="650" text-anchor="middle" class="font" font-size="11.5" font-weight="600" fill="#E2E8F0">Human Approval</text>
+    </g>
+</svg>

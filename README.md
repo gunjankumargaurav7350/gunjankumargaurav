@@ -49,49 +49,30 @@
 
 ## `$` whoami --verbose
 
-```bash
-┌──(gunjan㉿azure-cloud-devops)-[~/production]
-└─$ whoami --verbose --output=human
-
-╭───────────────────────────────────────────────────────────────────────────────────────╮
-│  NAME         : Gunjan Kumar Gaurav                                                   │
-│  ROLE         : Cloud & DevOps Engineer                                               │
-│  ORGANIZATION : Sify Digital Services Limited (Dec 2024 – Present)                    │
-│  EXPERIENCE   : 4+ Years IT Overall | 3+ Yrs Cloud & DevOps | 1 Yr SysAdmin           │
-│  LOCATION     : Noida, Uttar Pradesh, India                                           │
-│  EDUCATION    : B.E., Information Technology (2010–2015) — RGPV, Bhopal               │
-│                                                                                       │
-│  CERTIFICATIONS:                                                                      │
-│  🏆 Microsoft Certified: Azure Solutions Architect Expert (AZ-305)                    │
-│  🏅 Microsoft Certified: Azure Administrator Associate (AZ-104)                       │
-│                                                                                       │
-│  CORE FOCUS & MEASURED IMPACT:                                                        │
-│  🏛️ Landing Zone : Enterprise Azure Landing Zone & Hub-Spoke networks in Terraform    │
-│  ⚡ Velocity     : Automated Terraform releases, cutting deploy time by up to 50%     │
-│  🛡️ DevSecOps    : PR gates (SonarQube, Semgrep, OWASP ZAP, Checkov, tfsec, Trivy)    │
-│  📦 Supply Chain : Syft SBOM generation, Cosign signing & ~30% fewer prod findings    │
-│  📈 Compliance   : Raised Defender for Cloud secure score from ~65% to 85%            │
-│  🤖 Agentic AI   : Human-approved AI Agent POC for Terraform review & CI/CD triage    │
-╰───────────────────────────────────────────────────────────────────────────────────────╯
-```
+<p align="center">
+  <img src="./assets/whoami-terminal.svg" alt="Gunjan Kumar Gaurav — Terminal Profile &amp; Measured Impact" width="100%" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 
 ## 💡 Professional Summary
 
-Cloud & DevOps Engineer with **3+ years of hands-on Cloud and DevOps experience**, **1 year of Windows/Linux system administration**, and **4+ years in IT overall**.
-
-- **Microsoft Azure & IaC:** Works primarily on Microsoft Azure, designing **Azure Landing Zones** and **Hub-Spoke** network topologies with **Terraform** reusable modules, remote state, and state locking.
-- **CI/CD & DevSecOps:** Builds and maintains multi-stage **Azure DevOps (YAML & Classic)** pipelines and **GitHub Actions** workflows with integrated **SAST, secret, container, and IaC scanning gates**, **Syft** SBOM generation, and **Cosign** artifact signing.
-- **Identity & Governance:** Controls access and protects credentials using **Azure RBAC**, **PIM**, **Managed Identity**, **Azure Key Vault**, **Azure Policy**, and **Microsoft Defender for Cloud**.
-- **Observability & Scripting:** Handles day-to-day monitoring, diagnostics, and automation using **Azure Monitor**, **Log Analytics**, **PowerShell**, and **Bash**.
-- **Agentic AI (POC):** Recently built a **human-approved Agentic AI proof of concept** in which LLM-based AI agents review Terraform changes and assist with CI/CD failure troubleshooting.
+<p align="center">
+  <img src="./assets/professional-summary-bento.svg" alt="Professional Summary — Cloud &amp; DevOps Bento Architecture" width="100%" />
+</p>
 
 ---
 
 ## ⚡ Technical Skills
 
-<div align="center">
+<p align="center">
+  <img src="./assets/technical-skills-matrix.svg" alt="Technical Stack &amp; Tooling Radar across 9 Domains" width="100%" />
+</p>
+
+<details>
+<summary>📋 <b>Expand Full Plain-Text &amp; ATS Skill Matrix</b></summary>
+
+<br/>
 
 | Domain | Tools &amp; Technologies |
 | :--- | :--- |
@@ -105,7 +86,7 @@ Cloud & DevOps Engineer with **3+ years of hands-on Cloud and DevOps experience*
 | **Scripting & OS** | `PowerShell` `Bash` `Windows Server` `Linux` |
 | **Agentic AI (POC)** | `LLM-based AI Agents` `Terraform Review` `CI/CD Troubleshooting` `Human Approval` |
 
-</div>
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 
