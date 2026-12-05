@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="gs-title gs-desc">
+  <title id="gs-title">GitHub Engineering Snapshot — gunjankumargaurav7350</title>
+  <desc id="gs-desc">Live GitHub repository metrics and primary language distribution across HCL Terraform, PowerShell, Python, and Shell.</desc>
+  <defs>
+    <linearGradient id="gsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="60%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#130E29"/>
+    </linearGradient>
+    <linearGradient id="gsBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#8A2BE2"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="220" rx="14" fill="url(#gsBg)"/>
+  <rect x="1" y="1" width="1198" height="218" rx="13" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left Card: Profile Stats -->
+  <rect x="20" y="20" width="568" height="180" rx="10" fill="#091020" stroke="#0078D4" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="42" y="50" class="font" font-size="16" font-weight="700" fill="#38BDF8">GitHub Snapshot (@gunjankumargaurav7350)</text>
+  <line x1="42" y1="62" x2="566" y2="62" stroke="#1E293B" stroke-width="1"/>
+
+  <rect x="42" y="80" width="160" height="96" rx="8" fill="#0D162B" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="122" y="120" text-anchor="middle" class="font" font-size="28" font-weight="700" fill="#FFFFFF">31</text>
+  <text x="122" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">PUBLIC REPOS</text>
+
+  <rect x="220" y="80" width="160" height="96" rx="8" fill="#0D162B" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="300" y="120" text-anchor="middle" class="font" font-size="28" font-weight="700" fill="#34D399">10 / 10</text>
+  <text x="300" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">AUTOMATION CI GREEN</text>
+
+  <rect x="398" y="80" width="168" height="96" rx="8" fill="#0D162B" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="482" y="120" text-anchor="middle" class="font" font-size="28" font-weight="700" fill="#C084FC">HCL</text>
+  <text x="482" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">PRIMARY STACK</text>
+
+  <!-- Right Card: Top Languages Bar -->
+  <rect x="612" y="20" width="568" height="180" rx="10" fill="#091020" stroke="#8A2BE2" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="634" y="50" class="font" font-size="16" font-weight="700" fill="#C084FC">Most Used Languages (Owned Repositories)</text>
+  <line x1="634" y1="62" x2="1158" y2="62" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stacked Language Bar (width=524) -->
+  <rect x="634" y="84" width="398" height="16" rx="4" fill="#844FBA"/>
+  <rect x="1034" y="84" width="54" height="16" rx="2" fill="#012456" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="1090" y="84" width="54" height="16" rx="2" fill="#3572A5"/>
+  <rect x="1146" y="84" width="12" height="16" rx="3" fill="#89E051"/>
+
+  <!-- Legend -->
+  <circle cx="642" cy="134" r="5" fill="#844FBA"/>
+  <text x="655" y="138" class="font" font-size="13" fill="#E2E8F0">HCL (Terraform) — 75.9% (22 repos)</text>
+
+  <circle cx="922" cy="134" r="5" fill="#38BDF8"/>
+  <text x="935" y="138" class="font" font-size="13" fill="#E2E8F0">PowerShell — 10.3% (3 repos)</text>
+
+  <circle cx="642" cy="168" r="5" fill="#3572A5"/>
+  <text x="655" y="172" class="font" font-size="13" fill="#E2E8F0">Python — 10.3% (3 repos)</text>
+
+  <circle cx="922" cy="168" r="5" fill="#89E051"/>
+  <text x="935" y="172" class="font" font-size="13" fill="#E2E8F0">Shell — 3.4% (1 repo)</text>
+</svg>

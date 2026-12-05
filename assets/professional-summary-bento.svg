@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 475" width="1200" height="475" role="img" aria-labelledby="s-title s-desc">
   <title id="s-title">Professional Summary — Bento Architecture</title>
-  <desc id="s-desc">Cloud and DevOps Engineer summary across Azure and IaC, CI/CD and DevSecOps, Identity and Governance, Observability and Scripting, and Agentic AI POC.</desc>
+  <desc id="s-desc">Cloud and DevOps Engineer with 9+ years total IT experience and 4+ years hands-on Cloud and DevOps experience.</desc>
   <defs>
     <linearGradient id="sumBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B19"/>
@@ -25,23 +25,20 @@
   <rect x="0" y="0" width="1200" height="475" rx="16" fill="url(#sumDots)"/>
   <rect x="1" y="1" width="1198" height="473" rx="15" fill="none" stroke="#1E293B" stroke-width="2"/>
 
-  <!-- Hero Summary Strip -->
   <rect x="24" y="22" width="1152" height="72" rx="12" fill="url(#heroStrip)" stroke="#0078D4" stroke-opacity="0.65" stroke-width="1.5"/>
   <text x="44" y="51" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Cloud &amp; DevOps Engineer — Microsoft Azure · Terraform IaC · DevSecOps · Agentic AI POC</text>
-  <text x="44" y="75" class="font" font-size="13.5" fill="#CBD5E1">3+ years of hands-on Cloud &amp; DevOps experience, 1 year of Windows/Linux system administration, and 4+ years in IT overall.</text>
+  <text x="44" y="75" class="font" font-size="13.5" fill="#CBD5E1">9+ years of total IT experience, including 4+ years of hands-on Cloud &amp; DevOps and earlier Windows/Linux admin background.</text>
 
-  <rect x="978" y="39" width="178" height="36" rx="18" fill="#091020" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1.2"/>
-  <text x="1067" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#38BDF8">4+ YRS IT EXPERIENCE</text>
+  <rect x="974" y="39" width="184" height="36" rx="18" fill="#091020" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="1066" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#38BDF8">9+ YRS IT · 4+ CLOUD</text>
 
-  <!-- Row 1: 2 Large Bento Cards -->
-  <!-- Card 1: Azure & IaC -->
   <rect x="24" y="112" width="566" height="166" rx="12" fill="#0B1428" stroke="#0078D4" stroke-width="1.6"/>
   <rect x="24" y="112" width="566" height="6" rx="3" fill="#0078D4"/>
   <text x="46" y="146" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">01 · CLOUD ARCHITECTURE &amp; IAC</text>
   <text x="46" y="172" class="font" font-size="17" font-weight="700" fill="#FFFFFF">Microsoft Azure &amp; Terraform</text>
-  <text x="46" y="198" class="font" font-size="13" fill="#CBD5E1">Works primarily on Microsoft Azure, designing Azure Landing Zones</text>
-  <text x="46" y="218" class="font" font-size="13" fill="#CBD5E1">and Hub-Spoke network topologies with reusable Terraform modules,</text>
-  <text x="46" y="238" class="font" font-size="13" fill="#CBD5E1">remote state management, and state locking across environments.</text>
+  <text x="46" y="198" class="font" font-size="13" fill="#CBD5E1">Builds and supports Azure environments using Terraform, including</text>
+  <text x="46" y="218" class="font" font-size="13" fill="#CBD5E1">Landing Zone components, Hub-Spoke networking, reusable modules,</text>
+  <text x="46" y="238" class="font" font-size="13" fill="#CBD5E1">and remote state with state locking across environments.</text>
   <rect x="46" y="250" width="125" height="19" rx="4" fill="#0078D4" fill-opacity="0.2"/>
   <text x="108" y="263" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">Azure Landing Zone</text>
   <rect x="179" y="250" width="102" height="19" rx="4" fill="#0078D4" fill-opacity="0.2"/>
@@ -49,49 +46,44 @@
   <rect x="289" y="250" width="122" height="19" rx="4" fill="#0078D4" fill-opacity="0.2"/>
   <text x="350" y="263" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">Terraform Modules</text>
 
-  <!-- Card 2: CI/CD & DevSecOps -->
   <rect x="610" y="112" width="566" height="166" rx="12" fill="#12102B" stroke="#8A2BE2" stroke-width="1.6"/>
   <rect x="610" y="112" width="566" height="6" rx="3" fill="#8A2BE2"/>
-  <text x="632" y="146" class="mono" font-size="11.5" font-weight="700" fill="#C084FC">02 · DELIVERY &amp; SHIFT-LEFT SECURITY</text>
-  <text x="632" y="172" class="font" font-size="17" font-weight="700" fill="#FFFFFF">CI/CD &amp; DevSecOps Pipelines</text>
-  <text x="632" y="198" class="font" font-size="13" fill="#CBD5E1">Builds and maintains multi-stage Azure DevOps (YAML &amp; Classic)</text>
-  <text x="632" y="218" class="font" font-size="13" fill="#CBD5E1">pipelines and GitHub Actions workflows with SAST, secret, container,</text>
-  <text x="632" y="238" class="font" font-size="13" fill="#CBD5E1">and IaC scanning gates, Syft SBOM generation, and Cosign signing.</text>
+  <text x="632" y="146" class="mono" font-size="11.5" font-weight="700" fill="#C084FC">02 · CI/CD &amp; DEVSECOPS PIPELINES</text>
+  <text x="632" y="172" class="font" font-size="17" font-weight="700" fill="#FFFFFF">Azure DevOps, GitHub Actions &amp; Security Gates</text>
+  <text x="632" y="198" class="font" font-size="13" fill="#CBD5E1">Builds and supports Azure DevOps YAML multi-stage and Classic</text>
+  <text x="632" y="218" class="font" font-size="13" fill="#CBD5E1">Build/Release pipelines plus GitHub Actions workflows integrating</text>
+  <text x="632" y="238" class="font" font-size="13" fill="#CBD5E1">SonarQube, tfsec, TFLint, Checkov, Trivy, TruffleHog &amp; Terratest.</text>
   <rect x="632" y="250" width="110" height="19" rx="4" fill="#8A2BE2" fill-opacity="0.22"/>
   <text x="687" y="263" text-anchor="middle" class="mono" font-size="10" fill="#E9D5FF">Azure DevOps</text>
   <rect x="750" y="250" width="110" height="19" rx="4" fill="#8A2BE2" fill-opacity="0.22"/>
   <text x="805" y="263" text-anchor="middle" class="mono" font-size="10" fill="#E9D5FF">GitHub Actions</text>
-  <rect x="868" y="250" width="128" height="19" rx="4" fill="#8A2BE2" fill-opacity="0.22"/>
-  <text x="932" y="263" text-anchor="middle" class="mono" font-size="10" fill="#E9D5FF">Syft SBOM · Cosign</text>
+  <rect x="868" y="250" width="140" height="19" rx="4" fill="#8A2BE2" fill-opacity="0.22"/>
+  <text x="938" y="263" text-anchor="middle" class="mono" font-size="10" fill="#E9D5FF">tfsec · Checkov · Trivy</text>
 
-  <!-- Row 2: 3 Bento Cards -->
-  <!-- Card 3: Identity & Governance -->
   <rect x="24" y="294" width="370" height="160" rx="12" fill="#19140E" stroke="#F59E0B" stroke-width="1.6"/>
   <rect x="24" y="294" width="370" height="5" rx="2.5" fill="#F59E0B"/>
-  <text x="44" y="326" class="mono" font-size="11" font-weight="700" fill="#FBBF24">03 · ACCESS &amp; COMPLIANCE</text>
-  <text x="44" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Identity &amp; Governance</text>
-  <text x="44" y="378" class="font" font-size="12.5" fill="#CBD5E1">Controls access and protects credentials</text>
-  <text x="44" y="397" class="font" font-size="12.5" fill="#CBD5E1">using Azure RBAC, PIM, Managed Identity,</text>
-  <text x="44" y="416" class="font" font-size="12.5" fill="#CBD5E1">Key Vault, Azure Policy &amp; Defender for Cloud.</text>
-  <text x="44" y="440" class="mono" font-size="10.5" fill="#FDE68A">Least-Privilege · Secret-Free Pipelines</text>
+  <text x="44" y="326" class="mono" font-size="11" font-weight="700" fill="#FBBF24">03 · IDENTITY &amp; NETWORKING</text>
+  <text x="44" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Zero-Trust Access &amp; Core Network</text>
+  <text x="44" y="378" class="font" font-size="12.5" fill="#CBD5E1">Least-privilege RBAC, PIM, Managed Identity,</text>
+  <text x="44" y="397" class="font" font-size="12.5" fill="#CBD5E1">Key Vault &amp; Defender for Cloud paired with</text>
+  <text x="44" y="416" class="font" font-size="12.5" fill="#CBD5E1">VNets, NSGs, Azure Bastion &amp; App Gateway.</text>
+  <text x="44" y="440" class="mono" font-size="10.5" fill="#FDE68A">RBAC · Key Vault · Private Connectivity</text>
 
-  <!-- Card 4: Observability & Scripting -->
   <rect x="415" y="294" width="370" height="160" rx="12" fill="#0A1922" stroke="#06B6D4" stroke-width="1.6"/>
   <rect x="415" y="294" width="370" height="5" rx="2.5" fill="#06B6D4"/>
-  <text x="435" y="326" class="mono" font-size="11" font-weight="700" fill="#22D3EE">04 · OPERATIONS &amp; AUTOMATION</text>
-  <text x="435" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Observability &amp; Scripting</text>
-  <text x="435" y="378" class="font" font-size="12.5" fill="#CBD5E1">Handles day-to-day monitoring, diagnostics,</text>
-  <text x="435" y="397" class="font" font-size="12.5" fill="#CBD5E1">and infrastructure automation using Azure</text>
-  <text x="435" y="416" class="font" font-size="12.5" fill="#CBD5E1">Monitor, Log Analytics, PowerShell &amp; Bash.</text>
-  <text x="435" y="440" class="mono" font-size="10.5" fill="#67E8F9">Central Telemetry · Windows &amp; Linux</text>
+  <text x="435" y="326" class="mono" font-size="11" font-weight="700" fill="#22D3EE">04 · MONITORING &amp; SYSADMIN BASE</text>
+  <text x="435" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Operations &amp; Automation</text>
+  <text x="435" y="378" class="font" font-size="12.5" fill="#CBD5E1">Azure Monitor, Log Analytics, Grafana &amp; Bash/</text>
+  <text x="435" y="397" class="font" font-size="12.5" fill="#CBD5E1">PowerShell automation backed by 5+ yrs of</text>
+  <text x="435" y="416" class="font" font-size="12.5" fill="#CBD5E1">Windows/Linux admin &amp; TCP/IP troubleshooting.</text>
+  <text x="435" y="440" class="mono" font-size="10.5" fill="#67E8F9">Telemetry · PowerShell · Windows &amp; Linux</text>
 
-  <!-- Card 5: Agentic AI (POC) -->
   <rect x="806" y="294" width="370" height="160" rx="12" fill="#081E1A" stroke="#10B981" stroke-width="1.6"/>
   <rect x="806" y="294" width="370" height="5" rx="2.5" fill="#10B981"/>
-  <text x="826" y="326" class="mono" font-size="11" font-weight="700" fill="#34D399">05 · AI-ASSISTED DEVOPS</text>
-  <text x="826" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Agentic AI (POC)</text>
-  <text x="826" y="378" class="font" font-size="12.5" fill="#CBD5E1">Built a human-approved Agentic AI proof of</text>
-  <text x="826" y="397" class="font" font-size="12.5" fill="#CBD5E1">concept where LLM-based agents review</text>
-  <text x="826" y="416" class="font" font-size="12.5" fill="#CBD5E1">Terraform changes &amp; triage CI/CD failures.</text>
-  <text x="826" y="440" class="mono" font-size="10.5" fill="#6EE7B7">Human-in-the-Loop Approval Gate</text>
+  <text x="826" y="326" class="mono" font-size="11" font-weight="700" fill="#34D399">05 · AGENTIC AI (POC)</text>
+  <text x="826" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Human-Approved AI CI/CD</text>
+  <text x="826" y="378" class="font" font-size="12.5" fill="#CBD5E1">Integrates LLM-powered AI agents (GPT-5.5,</text>
+  <text x="826" y="397" class="font" font-size="12.5" fill="#CBD5E1">GPT-5.5 mini, Claude Opus 4.8) for Terraform</text>
+  <text x="826" y="416" class="font" font-size="12.5" fill="#CBD5E1">review &amp; pipeline failure analysis.</text>
+  <text x="826" y="440" class="mono" font-size="10.5" fill="#6EE7B7">Human Approval Before Any Action</text>
 </svg>

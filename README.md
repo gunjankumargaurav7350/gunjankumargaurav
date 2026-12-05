@@ -5,12 +5,12 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00D2FF&center=true&vCenter=true&width=950&lines=4%2B+Years+in+IT+%7C+3%2B+Yrs+Cloud+%26+DevOps+%7C+1+Yr+SysAdmin;Azure+Landing+Zone+(CAF)+%26+Hub-Spoke+Networking+in+Terraform;Azure+DevOps+(YAML)+%26+GitHub+Actions+with+Shift-Left+Security+Gates;Azure+RBAC%2C+Key+Vault%2C+Managed+Identity+%26+Defender+for+Cloud;Human-Approved+Agentic+AI+POC+for+Terraform+%26+CI%2FCD+Triage" alt="Gunjan Kumar Gaurav Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00D2FF&center=true&vCenter=true&width=950&lines=9%2B+Years+Total+IT+Experience+%7C+4%2B+Years+Cloud+%26+DevOps;Microsoft+Azure+%7C+Azure+Landing+Zone+(CAF)+%26+Hub-Spoke+Networking;Terraform+Reusable+Modules%2C+Remote+State+%26+Azure+DevOps+%2F+GH+Actions;DevSecOps+Gates%3A+SonarQube%2C+tfsec%2C+TFLint%2C+Checkov%2C+Trivy%2C+TruffleHog;Human-Approved+Agentic+AI+POC+(GPT-5.5+%26+Claude+Opus+4.8)" alt="Gunjan Kumar Gaurav Typing Banner" />
 </a>
 
 <br/><br/>
 
-[![Experience](https://img.shields.io/badge/EXPERIENCE-4%2B_Yrs_IT_%7C_3%2B_Yrs_Cloud_%26_DevOps-0078D4?style=for-the-badge&labelColor=0A0E27&logo=azuredevops&logoColor=white)](https://www.linkedin.com/in/gunjan-gaurav)
+[![Experience](https://img.shields.io/badge/EXPERIENCE-9%2B_Yrs_IT_%7C_4%2B_Yrs_Cloud_%26_DevOps-0078D4?style=for-the-badge&labelColor=0A0E27&logo=azuredevops&logoColor=white)](https://www.linkedin.com/in/gunjan-gaurav)
 [![Certification: AZ-305](https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-8A2BE2?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
 [![Certification: AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
 [![Profile Views](https://komarev.com/ghpvc/?username=gunjankumargaurav7350&label=PROFILE+VIEWS&color=0078D4&style=for-the-badge&labelColor=0A0E27)](https://github.com/gunjankumargaurav7350)
@@ -29,20 +29,20 @@
 <table width="100%">
   <tr>
     <td width="25%" align="center" valign="middle">
-      <h3 align="center">💼 4+ Years IT</h3>
-      <p align="center"><b>Cloud &amp; DevOps</b><br><sub>3+ Yrs Cloud/DevOps · 1 Yr SysAdmin</sub></p>
+      <h3 align="center">💼 9+ Years IT</h3>
+      <p align="center"><b>Cloud &amp; DevOps</b><br><sub>4+ Yrs Cloud/DevOps · SysAdmin Base</sub></p>
     </td>
     <td width="25%" align="center" valign="middle">
-      <h3 align="center">⚡ Up to 50% Faster</h3>
-      <p align="center"><b>Terraform Releases</b><br><sub>Automated &amp; Standardized IaC</sub></p>
+      <h3 align="center">🏛️ Landing Zones</h3>
+      <p align="center"><b>Azure CAF &amp; Hub-Spoke</b><br><sub>Modular Terraform &amp; Remote State</sub></p>
     </td>
     <td width="25%" align="center" valign="middle">
-      <h3 align="center">🛡️ 65% → 85%</h3>
-      <p align="center"><b>Cloud Compliance</b><br><sub>Defender for Cloud (2 Quarters)</sub></p>
+      <h3 align="center">🛡️ DevSecOps Gates</h3>
+      <p align="center"><b>Shift-Left Validation</b><br><sub>SonarQube · tfsec · Checkov · Trivy</sub></p>
     </td>
     <td width="25%" align="center" valign="middle">
-      <h3 align="center">🔒 ~30% Reduction</h3>
-      <p align="center"><b>Prod Security Findings</b><br><sub>PR Validation &amp; Scanning Gates</sub></p>
+      <h3 align="center">🤖 Agentic AI POC</h3>
+      <p align="center"><b>Human-in-the-Loop</b><br><sub>GPT-5.5 &amp; Claude Opus 4.8 Triage</sub></p>
     </td>
   </tr>
 </table>
@@ -50,12 +50,12 @@
 ## `$` whoami --verbose
 
 <p align="center">
-  <img src="./assets/whoami-terminal.svg" alt="Gunjan Kumar Gaurav — Terminal Profile &amp; Measured Impact" width="100%" />
+  <img src="./assets/whoami-terminal.svg" alt="Gunjan Kumar Gaurav — Terminal Profile &amp; Engineering Highlights" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 
-## 💡 Professional Summary
+## 💡 Profile &amp; Summary
 
 <p align="center">
   <img src="./assets/professional-summary-bento.svg" alt="Professional Summary — Cloud &amp; DevOps Bento Architecture" width="100%" />
@@ -76,15 +76,15 @@
 
 | Domain | Tools &amp; Technologies |
 | :--- | :--- |
-| **Cloud (Azure)** | `Microsoft Azure` `Azure Landing Zone (CAF)` `Hub-Spoke Networking` `Azure Governance` `Azure Policy` `VNets` `Subnets` `NSGs` `Route Tables` `Azure Bastion` `Application Gateway` |
-| **Infrastructure as Code** | `Terraform` `Terraform Modules` `Remote State & State Locking` `Bicep` |
-| **CI/CD & DevOps** | `Azure DevOps` `YAML Pipelines` `Multi-Stage Pipelines` `Classic Build & Release` `GitHub Actions` `Service Connections` `Self-Hosted Agents` `Git` `GitHub` `Azure Repos` |
-| **Containers** | `Docker` `Kubernetes` `AKS` |
-| **DevSecOps & Security Scanning** | `SonarQube` `Semgrep` `OWASP ZAP` `Snyk` `OWASP Dependency-Check` `Dependabot` `Checkov` `tfsec` `TFLint` `KICS` `Terrascan` `OPA` `Trivy` `Grype` `Syft (SBOM)` `Cosign` `TruffleHog` `Gitleaks` `Terratest` |
-| **Identity & Governance** | `Azure RBAC` `PIM` `Managed Identity` `Key Vault` `Microsoft Defender for Cloud` `WAF` |
+| **Cloud Platform** | `Microsoft Azure` `Azure Landing Zone (CAF)` `Hub-Spoke Architecture` `Azure Governance` `Azure Policy` |
+| **Infrastructure as Code** | `Terraform` `Terraform Modules` `Remote State` `Bicep` |
+| **DevOps & CI/CD** | `Azure DevOps` `Azure Pipelines (YAML, Multi-Stage and Classic Build/Release)` `GitHub Actions` `Service Connections` `Self-Hosted Agents` `Git` `GitHub` `Azure Repos` |
+| **DevSecOps Tools** | `SonarQube` `tfsec` `TFLint` `Checkov` `Trivy` `TruffleHog` `Terratest` |
+| **Identity & Security** | `RBAC` `PIM` `Managed Identity` `Key Vault` `Defender for Cloud` `WAF` |
+| **Azure Networking** | `VNets` `Subnets` `NSGs` `Route Tables` `Azure Bastion` `Application Gateway` `TCP/IP` `DNS` `DHCP` |
 | **Monitoring** | `Azure Monitor` `Log Analytics` `Grafana` `Nagios` `Zabbix` `OpenCost` |
-| **Scripting & OS** | `PowerShell` `Bash` `Windows Server` `Linux` |
-| **Agentic AI (POC)** | `LLM-based AI Agents` `Terraform Review` `CI/CD Troubleshooting` `Human Approval` |
+| **Scripting & OS** | `PowerShell` `Bash` `Windows` `Linux` |
+| **Agentic AI** | `LLM-based AI Agents` `Terraform Review` `CI/CD Troubleshooting` `Human Approval` |
 
 </details>
 
@@ -93,132 +93,103 @@
 ## 💼 Professional Experience
 
 ### **Cloud & DevOps Engineer** — *Sify Digital Services Limited*
-**Noida, Uttar Pradesh** · `Dec 2024 – Present`
+`Dec 2024 – Present`
 
-- Created an enterprise **Azure Landing Zone** in **Terraform**, using reusable modules to standardize how subscriptions and resource groups are provisioned across teams.
-- Designed and supported **Hub-Spoke networks** (VNets, subnets, NSGs, route tables, Azure Bastion, Application Gateway) with private connectivity for enterprise workloads.
-- Assigned **Azure RBAC** roles through Terraform on a least-privilege basis, matched to each workload and operational need.
-- Managed **Key Vault** and **Managed Identity** to keep secrets and credentials out of pipelines and infrastructure code.
-- Built and maintained **Azure DevOps** pipelines in YAML, multi-stage, and Classic Build & Release formats with Service Connections and Self-Hosted Agents, and added **GitHub Actions** workflows for Terraform validation and delivery.
-- Introduced **SonarQube**, **Semgrep**, **OWASP ZAP**, **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, and **Terratest** as validation gates, with pull request checks that catch misconfigurations and exposed secrets before merge.
-- Generated an **SBOM with Syft** and signed build artifacts with **Cosign** before release; tracked the **Microsoft Defender for Cloud** secure score, raising environment compliance from **~65% to 85% over two quarters**.
-- Cut repeated security findings in production builds by **around 30%** once scanning gates were in place.
-- Configured **Azure Monitor** and **Log Analytics** for central visibility into infrastructure health and quicker troubleshooting.
-- Shortened deployment time by **up to 50%** by automating and standardizing Terraform releases.
-- Built a **proof of concept** in which AI agents review Terraform changes and help troubleshoot CI/CD failures, with **human approval required before any action**.
+- Built and maintained reusable **Terraform modules** for **Azure Landing Zone** provisioning, standardizing subscription and resource-group deployments.
+- Designed and supported **Hub-Spoke networking** with VNets, subnets, NSGs, route tables, Azure Bastion, Application Gateway, and private connectivity for enterprise workloads.
+- Implemented **Azure RBAC** role assignments through Terraform, applying least-privilege access based on workload and operational requirements.
+- Managed **Key Vault** and **Managed Identity** to keep application secrets and credentials out of pipeline definitions and infrastructure code.
+- Built and supported **Azure DevOps** YAML multi-stage and Classic Build/Release pipelines with Service Connections and Self-Hosted Agents; also used **GitHub Actions** for Terraform validation and delivery.
+- Integrated **SonarQube**, **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, and **Terratest** into pipeline validation and pull-request checks.
+- Used **Azure Monitor** and **Log Analytics** to review infrastructure health, centralize operational telemetry, and investigate issues.
+- Standardized Terraform release workflows to reduce manual deployment effort and improve consistency across environments.
+- Built an **Agentic AI proof of concept** to review Terraform changes and assist with CI/CD troubleshooting, with **human approval before production-impacting actions**.
 
 ---
 
-### **DevOps Engineer** — *Satin Creditcare Network Ltd*
-**Gurugram, Haryana** · `Jun 2024 – Dec 2024`
+### **Cloud & DevSecOps Engineer** — *Satin Creditcare Network Ltd*
+`Jun 2024 – Dec 2024`
 
-- Provisioned Azure VNets, subnets, storage, and compute through **Terraform** and reusable modules, replacing manual builds.
-- Set up **Azure Policy**, **Key Vault**-based secret management, **Managed Identity**, and **RBAC** restrictions across environments to support security, governance, and compliance.
-- Built **Azure DevOps CI/CD** with YAML pipelines, pull request validation, and multi-stage Terraform deployments.
-- Supported cloud migration and infrastructure modernization for core business workloads, and troubleshot infrastructure, networking, identity, and pipeline issues.
+- Provisioned Azure VNets, subnets, storage, and compute resources with **Terraform modules** instead of manual builds.
+- Applied **Azure Policy**, **Key Vault**-based secret management, and **RBAC** controls to support security and compliance across environments.
+- Built **Azure DevOps YAML** pipelines with pull-request validation and repeatable multi-stage Terraform deployments.
+- Supported cloud migration and infrastructure modernization; investigated networking, identity, infrastructure, and pipeline issues.
 
 ---
 
-### **Cloud & DevOps Engineer** — *Sampark Softwares Pvt. Ltd*
+### **Cloud & DevOps Engineer** — *Sampark Softwares Pvt. Ltd.*
 `May 2023 – Jun 2024`
 
-- Ran day-to-day Azure operations for VMs, storage, VNets, NSGs, and load balancers behind production applications, including infrastructure changes and incident resolution.
-- Shifted Azure resource provisioning from manual builds to **Terraform**, making infrastructure repeatable and version-controlled.
-- Scripted routine Windows and Linux administration tasks in **PowerShell**, cutting manual effort and configuration errors.
-- Monitored environment health with **Azure Monitor** to catch infrastructure issues earlier.
+- Supported Azure operations for virtual machines, storage, VNets, NSGs, and load balancers supporting production applications.
+- Moved repeatable Azure resource provisioning from manual builds to Terraform-managed, version-controlled infrastructure.
+- Automated Windows and Linux administration tasks with **PowerShell** and used **Azure Monitor** to review environment health.
 
 ---
 
-### **Cloud Support Engineer** — *IMSI Staffing Pvt. Ltd*
+### **Cloud Support Engineer** — *IMSI Staffing Pvt. Ltd.*
 `Oct 2022 – May 2023`
 
-- Supported Azure administration across networking, storage, and virtual machines for enterprise client environments.
-- Handled Windows and Linux server administration, including patching, backups, and monitoring, to keep services available.
-- Worked alongside senior engineers to diagnose connectivity problems and resolve infrastructure incidents.
+- Supported Azure administration across networking, storage, and virtual machines in enterprise client environments.
+- Handled Windows and Linux server administration, including patching, backups, monitoring, and routine operational support.
+- Worked with senior engineers to diagnose connectivity issues and resolve infrastructure incidents.
 
 ---
 
-### **Applicant Trainee Program** — *Think & Learn Pvt. Ltd.*
+### **System Administrator** — *Think & Learn Pvt. Ltd.*
 `Jul 2022 – Aug 2022`
 
 - Administered Windows and Linux servers, covering monitoring, patching, backups, user access, and security hardening.
-- Troubleshot TCP/IP, DNS, DHCP, and LAN/WAN issues.
+- Troubleshot TCP/IP, DNS, DHCP, and LAN/WAN connectivity issues.
+
+---
+
+### **System Administrator** — *Mahendrada Softtech Solutions Pvt. Ltd.*
+`Sep 2017 – Apr 2022`
+
+- Administered Windows/Linux servers, handling monitoring, patching, backups, user access, security hardening, and TCP/IP, DNS, DHCP, and LAN/WAN troubleshooting.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 
-## 🛠️ Core Projects & Architecture Blueprints
+## 🛠️ Core Projects &amp; Architecture Blueprints
 
 ### 1. Enterprise Azure Landing Zone (Terraform)
-Designed a Hub-Spoke Landing Zone with RBAC, governance guardrails, and Key Vault-backed secrets, using reusable Terraform modules for consistent provisioning across environments.
+Designed a Hub-Spoke Landing Zone with RBAC, governance guardrails, and Key Vault-backed secrets, using reusable Terraform modules to keep provisioning consistent across environments.
 
 <p align="center">
   <img src="./assets/azure-landing-zone-hub-spoke.svg" alt="Enterprise Hub and Spoke Architecture" width="100%" />
 </p>
 
-```text
-[ On-Premises / Enterprise Network ]
-                 |
-      (VPN / ExpressRoute)
-                 |
-                 v
-[ Hub VNet: Central Connectivity & Security ]
-   • Azure Bastion & Application Gateway (WAF)
-   • NSGs, Route Tables & Private DNS Zones
-                 |
-                 |--> (VNet Peering + Route Tables)
-                 |
-                 |--> [ Spoke 1: Workload VNet ]
-                 |       • App & DB Subnets + Private Connectivity
-                 |
-                 `--> [ Spoke 2: Shared Services VNet ]
-                         • Self-Hosted Agents & Central Tooling
-```
+- **Hub-Spoke Isolation:** Central Hub VNet hosting shared connectivity (Azure Bastion, Application Gateway, route tables, private DNS) peered to workload and shared-services Spokes.
+- **Identity & Secrets:** Least-privilege RBAC, Managed Identity, and Key Vault secrets managed via Terraform.
 
 ---
 
 ### 2. Azure DevSecOps CI/CD Pipeline
-Built Azure DevOps and GitHub Actions delivery workflows with Terraform validation and shift-left security scanning gates (**SonarQube**, **Semgrep**, **OWASP ZAP**, **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, **Terratest**), plus **Syft** SBOM generation and **Cosign** artifact signing.
+Built secure Azure DevOps and GitHub Actions delivery workflows with Terraform validation and security scanning, integrating **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, and **Terratest** as quality and security gates.
 
 <p align="center">
   <img src="./assets/scanning-tools.png" alt="DevSecOps Shift-Left Security Scanning Tools" width="90%" />
 </p>
 
-```text
-[ Pull Request (Azure Repos / GitHub) ]
-                 |
-                 v
-[ 1. Lint & Validate ]  --> terraform fmt / validate, TFLint
-                 |
-                 v
-[ 2. Security Gates ]   --> SonarQube, Semgrep, OWASP ZAP, tfsec, Checkov, Trivy, TruffleHog
-                 |
-                 v
-[ 3. Test & Plan ]      --> Terratest + Speculative Terraform Plan
-                 |
-                 v
-[ 4. SBOM & Sign ]      --> Syft SBOM Generation + Cosign Artifact Signing
-                 |
-                 v
-[ 5. Apply ]            --> Multi-Stage Release via Service Connection / Managed Identity
-```
+- **Pull-Request Quality Gates:** Automated `terraform fmt` / `validate`, TFLint, tfsec, Checkov, Trivy, and TruffleHog checks prior to merge.
+- **Automated Testing & Delivery:** Terratest validation and multi-stage Azure DevOps / GitHub Actions pipelines using Service Connections and Self-Hosted Agents.
 
 ---
 
-### 3. Terraform Infrastructure Automation & Azure Reference Architecture
-Built reusable Terraform modules and configured remote state with state locking for repeatable, collaborative infrastructure delivery across Azure networking, compute, storage, RBAC, and monitoring.
+### 3. Terraform Infrastructure Automation
+Built reusable Terraform modules and configured remote state with state locking to support repeatable, collaborative infrastructure delivery.
 
 <p align="center">
   <img src="./assets/azure-architecture-diagram.png" alt="Azure Reference Architecture Diagram" width="90%" />
 </p>
 
 - **Reusable Modules:** Standardized VNet, subnet, NSG, route table, storage, compute, Key Vault, and RBAC provisioning.
-- **State & Governance:** Remote state with state locking, least-privilege RBAC, Managed Identity, and Azure Policy guardrails.
-- **Observability:** Centralized diagnostics, metrics, and health alerts with Azure Monitor and Log Analytics.
+- **State & Observability:** Remote state locking backed by Azure Storage, paired with Azure Monitor and Log Analytics telemetry.
 
 ---
 
 ### 4. Agentic AI-Assisted CI/CD Pipeline (POC)
-Built a proof of concept using LLM-based AI Agents to review Terraform changes and help troubleshoot CI/CD failures, with **human approval required before any production-impacting action**.
+Building a proof-of-concept that integrates LLM-powered AI Agents — including **GPT-5.5**, **GPT-5.5 mini**, and **Claude Opus 4.8** — with CI/CD for Terraform validation and pipeline failure analysis. **Human approval is required before any production-impacting action.**
 
 <p align="center">
   <img src="./assets/agentic-ai-cicd-flow.svg" alt="Agentic AI-Assisted CI/CD Pipeline Flow (Draw.io / Visio)" width="100%" />
@@ -234,160 +205,102 @@ Built a proof of concept using LLM-based AI Agents to review Terraform changes a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
 
-## 🚀 Featured Repositories
+## 🚀 Featured Repositories &amp; Live Automation Labs
 
 <table width="100%">
 
-<!-- Row 1: Landing Zones & CI/CD Pipelines -->
+<!-- Row 1: Drift/Unlock & Provider Versioning -->
+<tr>
+<td width="50%" valign="top">
+
+### 🔄 [Terraform Drift &amp; State Unlock Automation](https://github.com/gunjankumargaurav7350/terraform-drift-and-state-unlock-automation)
+Scheduled `terraform plan -detailed-exitcode` drift checks, Azure Blob lease break &amp; `force-unlock` recovery, plus Teams/SMTP alerting with full HLD/LLD docs.
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [Terraform Provider Versioning Automation](https://github.com/gunjankumargaurav7350/terraform-provider-versioning-automation)
+Pinned `~>` constraints, multi-OS `.terraform.lock.hcl` (`linux_amd64` + `windows_amd64`), Dependabot, Renovate, and CI version policy gates.
+
+</td>
+</tr>
+
+<!-- Row 2: Resource Creation Email Notifier & Secret Detection -->
+<tr>
+<td width="50%" valign="top">
+
+### 📧 [Azure Resource Creation Email Notifier](https://github.com/gunjankumargaurav7350/azure-resource-creation-email-notifier)
+Subscription-scoped Azure Event Grid (`ResourceWriteSuccess`) + Terraform JSON plan parser dispatching formatted HTML email reports.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 [Secret Detection — Gitleaks &amp; TruffleHog](https://github.com/gunjankumargaurav7350/devsecops-secret-detection-gitleaks-trufflehog)
+Dual-engine shift-left credential scanning with custom Azure SAS/Storage/SPN rules, pre-commit hooks, and verified history checks.
+
+</td>
+</tr>
+
+<!-- Row 3: Infracost FinOps & tfsec Vulnerability Scan -->
+<tr>
+<td width="50%" valign="top">
+
+### 💰 [Terraform FinOps (Infracost)](https://github.com/gunjankumargaurav7350/terraform-finops-infracost-automation)
+Multi-environment (`dev`/`prod`) Infracost monthly cost estimation with automated PR budget cap and delta threshold enforcement.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [Terraform Vulnerability Scan (tfsec)](https://github.com/gunjankumargaurav7350/terraform-vulnerability-scan-tfsec)
+Automated `tfsec` IaC security gate with custom YAML governance checks (`CUS001`) and hardened Azure Key Vault &amp; NSG baselines.
+
+</td>
+</tr>
+
+<!-- Row 4: TFLint & IDP Platform Engineering -->
+<tr>
+<td width="50%" valign="top">
+
+### 🧹 [Terraform Linting (TFLint)](https://github.com/gunjankumargaurav7350/terraform-linting-tflint-automation)
+Recursive TFLint setup with `azurerm` ruleset, enforced `snake_case` naming, documented typed contracts, and pre-commit hooks.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 [Azure Platform Engineering &amp; IDP](https://github.com/gunjankumargaurav7350/azure-platform-engineering-idp)
+Backstage Golden Path Scaffolder template (`catalog-info.yaml` + `template.yaml`) dispatching compliant self-service Azure Terraform stacks.
+
+</td>
+</tr>
+
+<!-- Row 5: Subscription Onboarding/Offboarding & Enterprise Backup -->
+<tr>
+<td width="50%" valign="top">
+
+### 🪪 [Subscription Onboarding &amp; Offboarding](https://github.com/gunjankumargaurav7350/azure-subscription-onboarding-offboarding)
+Azure subscription vending (MG, RBAC, spoke VNet, budget) and safe lock-checked decommissioning with inventory export.
+
+</td>
+<td width="50%" valign="top">
+
+### 💾 [Azure Enterprise Backup Automation](https://github.com/gunjankumargaurav7350/azure-enterprise-backup-automation)
+Recovery Services Vault (GRS, CRR, immutability), VM/Azure Files policies, Data Protection Vault, and nightly compliance auditing.
+
+</td>
+</tr>
+
+<!-- Row 6: Core Enterprise Blueprints -->
 <tr>
 <td width="50%" valign="top">
 
 ### 🏛️ [Azure DevOps Enterprise Landing Zone](https://github.com/gunjankumargaurav7350/azure-devops-enterprise-landing-zone)
-
-Multi-stage Azure DevOps YAML delivery pipeline for Cloud Adoption Framework (CAF) Enterprise Landing Zones.
-
-<b>Key Components:</b><br>
-• Service Connection &amp; Managed Identity authentication<br>
-• Multi-stage delivery: Validation, Plan, Non-Prod, Prod<br>
-• Approval gates enforced prior to Production apply<br>
-• Management Group hierarchy &amp; Azure Policy guardrails<br>
-• Hub-Spoke VNet, Bastion, App Gateway &amp; Private DNS<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/azure-devops-enterprise-landing-zone"><b>🔗 Explore Azure DevOps Pipeline Repo →</b></a>
+Multi-stage Azure DevOps YAML delivery pipeline for CAF Enterprise Landing Zones (`Azure-Landing-Zone-Terraform` companion).
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🏗️ [Azure Terraform Enterprise Modules](https://github.com/gunjankumargaurav7350/azure-terraform-enterprise-modules)
-
-Modular Terraform IaC library using reusable modules, `for_each`, and `dynamic` blocks for consistent Azure provisioning.
-
-<b>Key Components:</b><br>
-• Virtual Network, Subnet, NSG &amp; Route Table modules<br>
-• Application Gateway (WAF) &amp; Azure Bastion modules<br>
-• Key Vault with Managed Identity &amp; least-privilege RBAC<br>
-• Remote state backend with state locking<br>
-• AKS cluster provisioning modules<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/azure-terraform-enterprise-modules"><b>🔗 Explore HCL Modules Repo →</b></a><br>
-<sub>*Companion: [Azure-Landing-Zone-Terraform](https://github.com/gunjankumargaurav7350/Azure-Landing-Zone-Terraform)*</sub>
-
-</td>
-</tr>
-
-<!-- Row 2: DevSecOps & AI-Assisted CI/CD -->
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [DevSecOps Pipeline Framework](https://github.com/gunjankumargaurav7350/devsecops-pipeline-framework)
-
-Shift-left CI/CD security automation across GitHub Actions and Azure DevOps with IaC, SAST, secret, and container scanning.
-
-<b>Security Gates &amp; Tools:</b><br>
-• SAST &amp; DAST: SonarQube, Semgrep, OWASP ZAP<br>
-• IaC Security: Checkov, tfsec, TFLint, KICS, Terrascan, OPA<br>
-• Secrets &amp; Dependencies: TruffleHog, Gitleaks, Snyk, Dependabot<br>
-• Containers &amp; Supply Chain: Trivy, Grype, Syft (SBOM), Cosign<br>
-• Automated module testing with Terratest<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/devsecops-pipeline-framework"><b>🔗 View DevSecOps Pipeline Framework →</b></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 [AI Cloud SRE MCP Agent](https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent)
-
-Proof-of-concept toolkit exploring LLM-based AI agents for Terraform review and CI/CD failure troubleshooting with human-in-the-loop approval.
-
-<b>Capabilities:</b><br>
-• Automated Terraform plan &amp; change review assistance<br>
-• CI/CD pipeline failure diagnostics and log summarization<br>
-• Human approval required before any production-impacting action<br>
-• Azure Monitor &amp; Log Analytics telemetry correlation<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent"><b>🔗 View AI Agent POC Repo →</b></a>
-
-</td>
-</tr>
-
-<!-- Row 3: Kubernetes GitOps & Zero-Trust Identity -->
-<tr>
-<td width="50%" valign="top">
-
-### ☸️ [Zero-Trust Kubernetes GitOps](https://github.com/gunjankumargaurav7350/zero-trust-kubernetes-gitops)
-
-AKS platform blueprint combining Kubernetes security controls, Managed Identity / Key Vault integration, and GitOps workflows.
-
-<b>Key Components:</b><br>
-• AKS cluster provisioning and container security scanning (Trivy)<br>
-• Key Vault secrets integration &amp; Managed Identity<br>
-• Declarative GitOps delivery and PR manifest validation<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/zero-trust-kubernetes-gitops"><b>🔗 View Kubernetes GitOps Repo →</b></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔐 [Zero-Trust Identity Governance](https://github.com/gunjankumargaurav7350/zero-trust-identity-governance)
-
-Governance framework for Azure RBAC, Privileged Identity Management (PIM), Azure Policy, and Microsoft Defender for Cloud posture.
-
-<b>Key Capabilities:</b><br>
-• Least-privilege Azure RBAC assigned via Terraform<br>
-• PIM, Managed Identity, and Key Vault secret management<br>
-• Azure Policy guardrails and Defender for Cloud tracking<br>
-• PowerShell automation and compliance reporting<br><br>
-
-<a href="https://github.com/gunjankumargaurav7350/zero-trust-identity-governance"><b>🔗 View Zero-Trust Identity Repo →</b></a>
-
-</td>
-</tr>
-
-<!-- Row 4: Additional Architecture Explorations -->
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ [Azure Microservices Event-Driven Platform](https://github.com/gunjankumargaurav7350/azure-microservices-eventdriven-platform)
-
-Reference architecture for asynchronous Azure Container Apps microservices using Dapr and Azure Service Bus.
-
-<a href="https://github.com/gunjankumargaurav7350/azure-microservices-eventdriven-platform"><b>🔗 View Microservices Platform Repo →</b></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🏛️ [Azure Monolith Modernization Accelerator](https://github.com/gunjankumargaurav7350/azure-legacy-monolith-migration-accelerator)
-
-Reference blueprint for re-platforming legacy workloads to Azure with private endpoints, Key Vault, and Managed Identity.
-
-<a href="https://github.com/gunjankumargaurav7350/azure-legacy-monolith-migration-accelerator"><b>🔗 View Monolith Migration Repo →</b></a>
-
-</td>
-</tr>
-
-<!-- Row 5: Resilience & Cost Observability -->
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [Multi-Region Active-Active Resilience](https://github.com/gunjankumargaurav7350/multi-region-active-active-resilience)
-
-Reference architecture for high-availability Azure deployments using global routing and multi-region resilience patterns.
-
-<a href="https://github.com/gunjankumargaurav7350/multi-region-active-active-resilience"><b>🔗 View Active-Active Resilience Repo →</b></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💰 [Cloud FinOps Sentinel Engine](https://github.com/gunjankumargaurav7350/cloud-finops-sentinel)
-
-Cloud cost visibility and governance exploration integrating Azure Policy tagging, telemetry hygiene, and OpenCost monitoring.
-
-<a href="https://github.com/gunjankumargaurav7350/cloud-finops-sentinel"><b>🔗 View Cloud FinOps Sentinel Repo →</b></a>
+### 🤖 [Agentic AI Terraform Reviewer](https://github.com/gunjankumargaurav7350/agentic-ai-terraform-reviewer) &amp; [AI SRE MCP Agent](https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent)
+Human-approved Agentic AI proof-of-concept repositories for Terraform change review and CI/CD pipeline failure triage.
 
 </td>
 </tr>
@@ -396,13 +309,10 @@ Cloud cost visibility and governance exploration integrating Azure Policy taggin
 
 ---
 
-## 🎓 Certifications & Education
+## 🎓 Certifications &amp; Education
 
-### Certifications
 - 🏆 **Microsoft Certified: Azure Solutions Architect Expert** (`AZ-305`)
 - 🏅 **Microsoft Certified: Azure Administrator Associate** (`AZ-104`)
-
-### Education
 - 🎓 **B.E., Information Technology** (`2010 – 2015`) — *Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
@@ -411,8 +321,7 @@ Cloud cost visibility and governance exploration integrating Azure Policy taggin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gunjankumargaurav7350&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunjankumargaurav7350&layout=compact&theme=tokyonight&hide_border=true" height="175" />
+<img src="./assets/github-stats.svg" alt="GitHub Snapshot &amp; Language Breakdown (@gunjankumargaurav7350)" width="100%" />
 
 <br/><br/>
 
