@@ -307,6 +307,15 @@ Human-approved Agentic AI proof-of-concept repositories for Terraform change rev
 
 </table>
 
+### 📂 Complete Public Engineering Repository Directory
+
+| Category | Repositories |
+| :--- | :--- |
+| **Azure Landing Zone &amp; Networking** | [Azure-Landing-Zone-Terraform](https://github.com/gunjankumargaurav7350/Azure-Landing-Zone-Terraform) · [azure-terraform-enterprise-modules](https://github.com/gunjankumargaurav7350/azure-terraform-enterprise-modules) · [terraform-azure-modules](https://github.com/gunjankumargaurav7350/terraform-azure-modules) · [azure-peering-private-endpoint](https://github.com/gunjankumargaurav7350/azure-peering-private-endpoint) |
+| **DevSecOps, Security &amp; Governance** | [azure-devsecops-pipeline](https://github.com/gunjankumargaurav7350/azure-devsecops-pipeline) · [devsecops-pipeline-framework](https://github.com/gunjankumargaurav7350/devsecops-pipeline-framework) · [enterprise-azure-devsecops-platform](https://github.com/gunjankumargaurav7350/enterprise-azure-devsecops-platform) · [zero-trust-identity-governance](https://github.com/gunjankumargaurav7350/zero-trust-identity-governance) · [supply-chain-security-sbom-cosign](https://github.com/gunjankumargaurav7350/supply-chain-security-sbom-cosign) |
+| **Observability, FinOps &amp; Cloud Platforms** | [azure-observability-as-code](https://github.com/gunjankumargaurav7350/azure-observability-as-code) · [cloud-finops-sentinel](https://github.com/gunjankumargaurav7350/cloud-finops-sentinel) · [zero-trust-kubernetes-gitops](https://github.com/gunjankumargaurav7350/zero-trust-kubernetes-gitops) · [multi-region-active-active-resilience](https://github.com/gunjankumargaurav7350/multi-region-active-active-resilience) · [azure-microservices-eventdriven-platform](https://github.com/gunjankumargaurav7350/azure-microservices-eventdriven-platform) · [azure-legacy-monolith-migration-accelerator](https://github.com/gunjankumargaurav7350/azure-legacy-monolith-migration-accelerator) |
+| **Portfolio &amp; Playbooks** | [gunjan-portfolio](https://github.com/gunjankumargaurav7350/gunjan-portfolio) · [devops](https://github.com/gunjankumargaurav7350/devops) |
+
 ---
 
 ## 🎓 Certifications &amp; Education
