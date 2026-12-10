@@ -1,19 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,45:0078D4,100:8A2BE2&height=280&section=header&text=GUNJAN%20KUMAR%20GAURAV&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26amp%3B%20DevOps%20Engineer%20%7C%20Azure%20%7C%20Terraform%20%7C%20DevSecOps&descAlignY=58&descSize=19&animation=fadeIn" width="100%"/>
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00D2FF&center=true&vCenter=true&width=950&lines=9%2B+Years+Total+IT+Experience+%7C+4%2B+Years+Cloud+%26+DevOps;Microsoft+Azure+%7C+Azure+Landing+Zone+(CAF)+%26+Hub-Spoke+Networking;Terraform+Reusable+Modules%2C+Remote+State+%26+Azure+DevOps+%2F+GH+Actions;DevSecOps+Gates%3A+SonarQube%2C+tfsec%2C+TFLint%2C+Checkov%2C+Trivy%2C+TruffleHog;Human-Approved+Agentic+AI+POC+(GPT-5.5+%26+Claude+Opus+4.8)" alt="Gunjan Kumar Gaurav Typing Banner" />
-</a>
+<img src="./assets/hero-banner.svg" alt="Gunjan Kumar Gaurav — Cloud &amp; DevOps Engineer" width="100%" />
 
 <br/><br/>
 
 [![Experience](https://img.shields.io/badge/EXPERIENCE-9%2B_Yrs_IT_%7C_4%2B_Yrs_Cloud_%26_DevOps-0078D4?style=for-the-badge&labelColor=0A0E27&logo=azuredevops&logoColor=white)](https://www.linkedin.com/in/gunjan-gaurav)
 [![Certification: AZ-305](https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-8A2BE2?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
 [![Certification: AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
-[![Profile Views](https://komarev.com/ghpvc/?username=gunjankumargaurav7350&label=PROFILE+VIEWS&color=0078D4&style=for-the-badge&labelColor=0A0E27)](https://github.com/gunjankumargaurav7350)
+[![Terraform](https://img.shields.io/badge/IaC-Terraform_Modules-844FBA?style=for-the-badge&labelColor=0A0E27&logo=terraform&logoColor=white)](https://github.com/gunjankumargaurav7350/Azure-Landing-Zone-Terraform)
 
 <br/>
 
@@ -24,7 +18,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 <table width="100%">
   <tr>
@@ -53,7 +47,7 @@
   <img src="./assets/whoami-terminal.svg" alt="Gunjan Kumar Gaurav — Terminal Profile &amp; Engineering Highlights" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 💡 Profile &amp; Summary
 
@@ -88,7 +82,7 @@
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 💼 Professional Experience
 
@@ -148,7 +142,7 @@
 
 - Administered Windows/Linux servers, handling monitoring, patching, backups, user access, security hardening, and TCP/IP, DNS, DHCP, and LAN/WAN troubleshooting.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 🛠️ Core Projects &amp; Architecture Blueprints
 
@@ -168,7 +162,7 @@ Designed a Hub-Spoke Landing Zone with RBAC, governance guardrails, and Key Vaul
 Built secure Azure DevOps and GitHub Actions delivery workflows with Terraform validation and security scanning, integrating **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, and **Terratest** as quality and security gates.
 
 <p align="center">
-  <img src="./assets/scanning-tools.png" alt="DevSecOps Shift-Left Security Scanning Tools" width="90%" />
+  <img src="./assets/scanning-tools.jpg" alt="DevSecOps Shift-Left Security Scanning Tools" width="90%" />
 </p>
 
 - **Pull-Request Quality Gates:** Automated `terraform fmt` / `validate`, TFLint, tfsec, Checkov, Trivy, and TruffleHog checks prior to merge.
@@ -200,10 +194,10 @@ Building a proof-of-concept that integrates LLM-powered AI Agents — including 
 </p>
 
 <p align="center">
-  <img src="./assets/llm-rag-ai-agent.png" alt="Agentic AI CI/CD Troubleshooting Architecture" width="90%" />
+  <img src="./assets/llm-rag-ai-agent.jpg" alt="Agentic AI CI/CD Troubleshooting Architecture" width="90%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 🚀 Featured Repositories &amp; Live Automation Labs
 
@@ -324,7 +318,7 @@ Human-approved Agentic AI proof-of-concept repositories for Terraform change rev
 - 🏅 **Microsoft Certified: Azure Administrator Associate** (`AZ-104`)
 - 🎓 **B.E., Information Technology** (`2010 – 2015`) — *Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 📊 GitHub Analytics
 
@@ -332,13 +326,9 @@ Human-approved Agentic AI proof-of-concept repositories for Terraform change rev
 
 <img src="./assets/github-stats.svg" alt="GitHub Snapshot &amp; Language Breakdown (@gunjankumargaurav7350)" width="100%" />
 
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gunjankumargaurav7350&theme=tokyonight&hide_border=true" width="90%" />
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:0078D4,100:8A2BE2&height=4&width=1000" width="100%"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 🤝 Let's Connect
 
@@ -352,11 +342,7 @@ Open to connecting on **Microsoft Azure**, **Azure Landing Zones**, **Terraform*
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,45:0078D4,100:8A2BE2&height=160&section=footer&animation=fadeIn" width="100%"/>
+<img src="./assets/footer-banner.svg" alt="Engineering Philosophy &amp; Footer" width="100%" />
 
 <sub>⭐ Feel free to explore and star any repositories that help in your Azure &amp; DevSecOps journey!</sub>
 
