@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 475" width="1200" height="475" role="img" aria-labelledby="s-title s-desc">
   <title id="s-title">Professional Summary — Bento Architecture</title>
-  <desc id="s-desc">Cloud and DevOps Engineer with 9+ years total IT experience and 4+ years hands-on Cloud and DevOps experience.</desc>
+  <desc id="s-desc">Azure DevOps Engineer with 9+ years in IT and 5+ years hands-on Microsoft Azure, Terraform and CI/CD.</desc>
   <defs>
     <linearGradient id="sumBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B19"/>
@@ -26,11 +26,11 @@
   <rect x="1" y="1" width="1198" height="473" rx="15" fill="none" stroke="#1E293B" stroke-width="2"/>
 
   <rect x="24" y="22" width="1152" height="72" rx="12" fill="url(#heroStrip)" stroke="#0078D4" stroke-opacity="0.65" stroke-width="1.5"/>
-  <text x="44" y="51" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Cloud &amp; DevOps Engineer — Microsoft Azure · Terraform IaC · DevSecOps · Agentic AI POC</text>
-  <text x="44" y="75" class="font" font-size="13.5" fill="#CBD5E1">9+ years of total IT experience, including 4+ years of hands-on Cloud &amp; DevOps and earlier Windows/Linux admin background.</text>
+  <text x="44" y="51" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Azure DevOps Engineer — Microsoft Azure · Terraform · CI/CD · DevSecOps · Agentic AI POC</text>
+  <text x="44" y="75" class="font" font-size="13.5" fill="#CBD5E1">9+ years in IT, including 5+ years of hands-on work on Microsoft Azure, Terraform &amp; CI/CD, and earlier SysAdmin base.</text>
 
   <rect x="974" y="39" width="184" height="36" rx="18" fill="#091020" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1.2"/>
-  <text x="1066" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#38BDF8">9+ YRS IT · 4+ CLOUD</text>
+  <text x="1066" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#38BDF8">9+ YRS IT · 5+ AZURE</text>
 
   <rect x="24" y="112" width="566" height="166" rx="12" fill="#0B1428" stroke="#0078D4" stroke-width="1.6"/>
   <rect x="24" y="112" width="566" height="6" rx="3" fill="#0078D4"/>
@@ -82,8 +82,8 @@
   <rect x="806" y="294" width="370" height="5" rx="2.5" fill="#10B981"/>
   <text x="826" y="326" class="mono" font-size="11" font-weight="700" fill="#34D399">05 · AGENTIC AI (POC)</text>
   <text x="826" y="351" class="font" font-size="16" font-weight="700" fill="#FFFFFF">Human-Approved AI CI/CD</text>
-  <text x="826" y="378" class="font" font-size="12.5" fill="#CBD5E1">Integrates LLM-powered AI agents (GPT-5.5,</text>
-  <text x="826" y="397" class="font" font-size="12.5" fill="#CBD5E1">GPT-5.5 mini, Claude Opus 4.8) for Terraform</text>
-  <text x="826" y="416" class="font" font-size="12.5" fill="#CBD5E1">review &amp; pipeline failure analysis.</text>
+  <text x="826" y="378" class="font" font-size="12.5" fill="#CBD5E1">Integrates LLM agents with CI/CD pipelines</text>
+  <text x="826" y="397" class="font" font-size="12.5" fill="#CBD5E1">for Terraform change review &amp; failure RCA,</text>
+  <text x="826" y="416" class="font" font-size="12.5" fill="#CBD5E1">keeping human approval in the loop.</text>
   <text x="826" y="440" class="mono" font-size="10.5" fill="#6EE7B7">Human Approval Before Any Action</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="hb-title hb-desc">
-  <title id="hb-title">Gunjan Kumar Gaurav — Cloud and DevOps Engineer</title>
-  <desc id="hb-desc">Portfolio header banner showcasing 9+ years IT experience, 4+ years Cloud and DevOps, Azure Landing Zones, Modular Terraform, Shift-Left DevSecOps, and Human-Approved Agentic AI.</desc>
+  <title id="hb-title">Gunjan Kumar Gaurav — Azure DevOps Engineer</title>
+  <desc id="hb-desc">Portfolio header banner showcasing 9+ years IT experience, 5+ years hands-on Microsoft Azure, Terraform and CI/CD, Azure Landing Zones, Shift-Left DevSecOps, and Human-Approved Agentic AI.</desc>
   <defs>
     <linearGradient id="hbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0A0E27"/>
@@ -32,9 +32,9 @@
 
   <!-- Hero Identity -->
   <text x="600" y="102" text-anchor="middle" class="title" font-size="48" fill="#FFFFFF">GUNJAN KUMAR GAURAV</text>
-  <text x="600" y="146" text-anchor="middle" class="sub" font-size="21" fill="#E2E8F0">Cloud &amp; DevOps Engineer  |  Azure  |  Terraform  |  DevSecOps</text>
+  <text x="600" y="146" text-anchor="middle" class="sub" font-size="21" fill="#E2E8F0">Azure DevOps Engineer  |  Microsoft Azure  |  Terraform  |  CI/CD</text>
 
   <!-- Fast Local Engineering Ticker Strip (Replaces external typing-svg) -->
   <rect x="75" y="254" width="1050" height="38" rx="19" fill="#0A1020" stroke="#1E3A5F" stroke-width="1.4"/>
-  <text x="600" y="278" text-anchor="middle" class="mono" font-size="14" fill="#00D2FF">9+ Yrs IT  |  Azure Landing Zones (CAF)  |  Modular Terraform  |  DevSecOps Gates  |  Human-Approved Agentic AI</text>
+  <text x="600" y="278" text-anchor="middle" class="mono" font-size="14" fill="#00D2FF">9+ Yrs IT  |  5+ Yrs Azure, Terraform &amp; CI/CD  |  Landing Zones (Hub-Spoke)  |  Shift-Left DevSecOps  |  Agentic AI POC</text>
 </svg>

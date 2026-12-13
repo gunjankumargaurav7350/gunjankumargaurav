@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Gunjan Kumar Gaurav — Cloud &amp; DevOps Engineer" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Gunjan Kumar Gaurav — Azure DevOps Engineer" width="100%" />
 
 <br/><br/>
 
-[![Experience](https://img.shields.io/badge/EXPERIENCE-9%2B_Yrs_IT_%7C_4%2B_Yrs_Cloud_%26_DevOps-0078D4?style=for-the-badge&labelColor=0A0E27&logo=azuredevops&logoColor=white)](https://www.linkedin.com/in/gunjan-gaurav)
+[![Experience](https://img.shields.io/badge/EXPERIENCE-9%2B_Yrs_IT_%7C_5%2B_Yrs_Azure%2C_Terraform_%26_CI%2FCD-0078D4?style=for-the-badge&labelColor=0A0E27&logo=azuredevops&logoColor=white)](https://www.linkedin.com/in/gunjan-gaurav)
 [![Certification: AZ-305](https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-8A2BE2?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
 [![Certification: AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=for-the-badge&labelColor=0A0E27&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/gunjankumargaurav/)
 [![Terraform](https://img.shields.io/badge/IaC-Terraform_Modules-844FBA?style=for-the-badge&labelColor=0A0E27&logo=terraform&logoColor=white)](https://github.com/gunjankumargaurav7350/Azure-Landing-Zone-Terraform)
@@ -24,7 +24,7 @@
   <tr>
     <td width="25%" align="center" valign="middle">
       <h3 align="center">💼 9+ Years IT</h3>
-      <p align="center"><b>Cloud &amp; DevOps</b><br><sub>4+ Yrs Cloud/DevOps · SysAdmin Base</sub></p>
+      <p align="center"><b>Azure DevOps Engineer</b><br><sub>5+ Yrs Azure, Terraform &amp; CI/CD</sub></p>
     </td>
     <td width="25%" align="center" valign="middle">
       <h3 align="center">🏛️ Landing Zones</h3>
@@ -36,7 +36,7 @@
     </td>
     <td width="25%" align="center" valign="middle">
       <h3 align="center">🤖 Agentic AI POC</h3>
-      <p align="center"><b>Human-in-the-Loop</b><br><sub>GPT-5.5 &amp; Claude Opus 4.8 Triage</sub></p>
+      <p align="center"><b>Human-in-the-Loop</b><br><sub>Terraform Review &amp; CI/CD Analysis</sub></p>
     </td>
   </tr>
 </table>
@@ -51,8 +51,10 @@
 
 ## 💡 Profile &amp; Summary
 
+Azure DevOps Engineer with **9+ years in IT**, including **5+ years of hands-on work on Microsoft Azure, Terraform and CI/CD**. At **Sify Digital Services**, builds Azure Landing Zone foundations (Hub-Spoke networking, reusable Terraform modules with remote state, least-privilege RBAC) and the Azure DevOps and GitHub Actions pipelines that deploy them. Brings shift-left security into delivery with **SonarQube, Checkov, tfsec, TFLint, Trivy and TruffleHog** as pull-request gates, and keeps secrets out of code using **Azure Key Vault and Managed Identity**. A Windows/Linux System Administrator background still helps in networking and incident troubleshooting. Recently built an **Agentic AI proof of concept** for Terraform review and CI/CD failure analysis with human approval in the loop. **Microsoft Certified: AZ-305 and AZ-104.**
+
 <p align="center">
-  <img src="./assets/professional-summary-bento.svg" alt="Professional Summary — Cloud &amp; DevOps Bento Architecture" width="100%" />
+  <img src="./assets/professional-summary-bento.svg" alt="Professional Summary — Azure DevOps Bento Architecture" width="100%" />
 </p>
 
 ---
@@ -86,61 +88,65 @@
 
 ## 💼 Professional Experience
 
-### **Cloud & DevOps Engineer** — *Sify Digital Services Limited*
+### **Azure DevOps Engineer** — *Sify Digital Services Limited*
 `Dec 2024 – Present`
 
-- Built and maintained reusable **Terraform modules** for **Azure Landing Zone** provisioning, standardizing subscription and resource-group deployments.
-- Designed and supported **Hub-Spoke networking** with VNets, subnets, NSGs, route tables, Azure Bastion, Application Gateway, and private connectivity for enterprise workloads.
-- Implemented **Azure RBAC** role assignments through Terraform, applying least-privilege access based on workload and operational requirements.
-- Managed **Key Vault** and **Managed Identity** to keep application secrets and credentials out of pipeline definitions and infrastructure code.
-- Built and supported **Azure DevOps** YAML multi-stage and Classic Build/Release pipelines with Service Connections and Self-Hosted Agents; also used **GitHub Actions** for Terraform validation and delivery.
-- Integrated **SonarQube**, **tfsec**, **TFLint**, **Checkov**, **Trivy**, **TruffleHog**, and **Terratest** into pipeline validation and pull-request checks.
-- Used **Azure Monitor** and **Log Analytics** to review infrastructure health, centralize operational telemetry, and investigate issues.
-- Standardized Terraform release workflows to reduce manual deployment effort and improve consistency across environments.
-- Built an **Agentic AI proof of concept** to review Terraform changes and assist with CI/CD troubleshooting, with **human approval before production-impacting actions**.
+- Develop and maintain reusable **Terraform modules** for **Azure Landing Zone** provisioning, giving teams one standard way to create subscriptions, resource groups, and baseline resources; manage remote state with locking so multiple engineers can deploy safely.
+- Design and support **Hub-Spoke network topology** for enterprise workloads: VNets, subnets, NSGs, route tables, Azure Bastion, Application Gateway, and private connectivity.
+- Codify **Azure RBAC** role assignments in Terraform and apply least-privilege access based on workload and operational needs.
+- Removed hard-coded secrets from pipelines and IaC by moving credentials to **Azure Key Vault** and authenticating services through **Managed Identity**.
+- Build and run **Azure DevOps YAML multi-stage pipelines** and Classic Build/Release pipelines with Service Connections and Self-Hosted Agents; use **GitHub Actions** for Terraform validation and delivery.
+- Added shift-left security gates to pull requests: **SonarQube** for code quality, **Checkov**, **tfsec** and **TFLint** for IaC misconfigurations, **Trivy** for vulnerabilities, **TruffleHog** for leaked secrets, and **Terratest** for module testing.
+- Standardized the Terraform release workflow across environments, reducing manual deployment steps and configuration drift.
+- Use **Azure Monitor** and **Log Analytics** to centralize operational telemetry, track infrastructure health, and investigate incidents.
+- Built an **Agentic AI proof of concept** that reviews Terraform changes and analyses CI/CD pipeline failures, with mandatory **human approval** before any production-impacting action.
 
 ---
 
-### **Cloud & DevSecOps Engineer** — *Satin Creditcare Network Ltd*
+### **Azure DevOps Engineer** — *Satin Creditcare Network Ltd*
 `Jun 2024 – Dec 2024`
 
-- Provisioned Azure VNets, subnets, storage, and compute resources with **Terraform modules** instead of manual builds.
-- Applied **Azure Policy**, **Key Vault**-based secret management, and **RBAC** controls to support security and compliance across environments.
+- Provisioned Azure VNets, subnets, storage accounts, and compute resources through **Terraform modules**, replacing manual portal builds.
+- Enforced **Azure Policy** guardrails, **RBAC** controls, and **Key Vault**-based secret management to meet security and compliance requirements in a financial-services environment.
 - Built **Azure DevOps YAML** pipelines with pull-request validation and repeatable multi-stage Terraform deployments.
-- Supported cloud migration and infrastructure modernization; investigated networking, identity, infrastructure, and pipeline issues.
+- Supported cloud migration and infrastructure modernization; troubleshot networking, identity, infrastructure, and pipeline issues through to resolution.
 
 ---
 
-### **Cloud & DevOps Engineer** — *Sampark Softwares Pvt. Ltd.*
+### **Azure DevOps Engineer** — *Sampark Softwares Pvt. Ltd.*
 `May 2023 – Jun 2024`
 
-- Supported Azure operations for virtual machines, storage, VNets, NSGs, and load balancers supporting production applications.
-- Moved repeatable Azure resource provisioning from manual builds to Terraform-managed, version-controlled infrastructure.
-- Automated Windows and Linux administration tasks with **PowerShell** and used **Azure Monitor** to review environment health.
+- Ran day-to-day Azure operations for production applications across virtual machines, storage, VNets, NSGs, and load balancers.
+- Moved repeatable resource provisioning from manual builds to version-controlled **Terraform** code in Git.
+- Wrote **PowerShell** scripts to automate routine Windows and Linux administration tasks.
+- Monitored environment health with **Azure Monitor** and handled production infrastructure issues.
 
 ---
 
 ### **Cloud Support Engineer** — *IMSI Staffing Pvt. Ltd.*
 `Oct 2022 – May 2023`
 
-- Supported Azure administration across networking, storage, and virtual machines in enterprise client environments.
-- Handled Windows and Linux server administration, including patching, backups, monitoring, and routine operational support.
-- Worked with senior engineers to diagnose connectivity issues and resolve infrastructure incidents.
+- Administered Azure networking, storage, and virtual machines for enterprise client environments.
+- Managed Windows and Linux servers, covering patching, backups, monitoring, and routine operations.
+- Worked with senior engineers to diagnose connectivity problems and resolve infrastructure incidents.
 
 ---
 
 ### **System Administrator** — *Think & Learn Pvt. Ltd.*
 `Jul 2022 – Aug 2022`
 
-- Administered Windows and Linux servers, covering monitoring, patching, backups, user access, and security hardening.
-- Troubleshot TCP/IP, DNS, DHCP, and LAN/WAN connectivity issues.
+- Administered Windows and Linux servers, covering monitoring, patching, backups, user access, and hardening.
+- Troubleshot TCP/IP, DNS, DHCP, and LAN/WAN connectivity issues for users and servers.
 
 ---
 
 ### **System Administrator** — *Mahendrada Softtech Solutions Pvt. Ltd.*
 `Sep 2017 – Apr 2022`
 
-- Administered Windows/Linux servers, handling monitoring, patching, backups, user access, security hardening, and TCP/IP, DNS, DHCP, and LAN/WAN troubleshooting.
+- Managed Windows and Linux servers, owning monitoring, patch management, and user access.
+- Ran backup and recovery routines and applied OS security hardening across the server estate.
+- Resolved TCP/IP, DNS, DHCP, and LAN/WAN issues, building the networking base later used in Azure work.
+- Worked hands-on with **Microsoft Azure** from 2021, alongside Windows and Linux server administration.
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -183,7 +189,7 @@ Built reusable Terraform modules and configured remote state with state locking 
 ---
 
 ### 4. Agentic AI-Assisted CI/CD Pipeline (POC)
-Building a proof-of-concept that integrates LLM-powered AI Agents — including **GPT-5.5**, **GPT-5.5 mini**, and **Claude Opus 4.8** — with CI/CD for Terraform validation and pipeline failure analysis. **Human approval is required before any production-impacting action.**
+Built a proof-of-concept integrating LLM agents with CI/CD for Terraform review and pipeline failure analysis, with **human approval in the loop** before any production action.
 
 <p align="center">
   <img src="./assets/agentic-ai-cicd-flow.svg" alt="Agentic AI-Assisted CI/CD Pipeline Flow (Draw.io / Visio)" width="100%" />
