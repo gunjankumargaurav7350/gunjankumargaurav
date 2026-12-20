@@ -299,8 +299,8 @@ Multi-stage Azure DevOps YAML delivery pipeline for CAF Enterprise Landing Zones
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [Agentic AI Terraform Reviewer](https://github.com/gunjankumargaurav7350/agentic-ai-terraform-reviewer) &amp; [AI SRE MCP Agent](https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent)
-Human-approved Agentic AI proof-of-concept repositories for Terraform change review and CI/CD pipeline failure triage.
+### 🤖 [Azure AIOps &amp; Ollama LLM Platform](https://github.com/gunjankumargaurav7350/azure-aiops-ollama-platform) · [Agentic AI Reviewer](https://github.com/gunjankumargaurav7350/agentic-ai-terraform-reviewer) · [AI SRE MCP](https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent)
+Local Ollama (`llama3.2:1b`) triage API, Postman test suite, Azure Functions, Logic Apps, Policies, Terraform/Bicep IaC, and OWASP DevSecOps gates.
 
 </td>
 </tr>
